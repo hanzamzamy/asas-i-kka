@@ -565,5 +565,5 @@ if __name__ == "__main__":
     for i, q in enumerate(Q): q["id"] = f"{q['set']}-{i}"
     data = dict(mc=Q, essay=E, kisi=KISI, esai=ESAI, topik=TOPIK)
     (here / "questions.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
-    (here.parent / "web" / "questions.js").write_text("window.BANK = " + json.dumps(data, ensure_ascii=False) + ";")
+    (here.parent / "docs" / "questions.js").write_text("window.BANK = " + json.dumps(data, ensure_ascii=False) + ";")
     print("OK" if ok else "ADA YANG GAGAL")

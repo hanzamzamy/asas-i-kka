@@ -24,12 +24,12 @@
   }
   // ---- Asli atau AI? ----
   let gambar = (
-    ("/web/media/ai-craiyon.jpg", true, "Dibuat dengan Craiyon sekitar 2022. Wajah dan tangannya meleleh."),
-    ("/web/media/asli-tari.jpg", false, "Penari Bali dari kelompok Sekar Jepun, 2014. Foto asli boleh saja terlihat sangat indah."),
-    ("/web/media/ai-kucing.jpg", true, "Matanya terlalu lebar dan bening, dan benda kuning di depannya tidak jelas apa."),
-    ("/web/media/asli-mobil.jpg", false, "Diambil di Georgia, 2014. Pantulan di kaca dan debu di mobilnya wajar."),
-    ("/web/media/ai-pejabat.jpg", true, "Pin di jasnya cuma gumpalan kuning tanpa lambang, dan telepon di pojok kiri bawah menyatu dengan meja."),
-    ("/web/media/asli-jalan.jpg", false, "Diambil di Kutaisi, Georgia, 2014. Tulisan di payung itu huruf Georgia sungguhan, dan orang-orang di belakang bentuknya utuh."))
+    ("/docs/media/ai-craiyon.jpg", true, "Dibuat dengan Craiyon sekitar 2022. Wajah dan tangannya meleleh."),
+    ("/docs/media/asli-tari.jpg", false, "Penari Bali dari kelompok Sekar Jepun, 2014. Foto asli boleh saja terlihat sangat indah."),
+    ("/docs/media/ai-kucing.jpg", true, "Matanya terlalu lebar dan bening, dan benda kuning di depannya tidak jelas apa."),
+    ("/docs/media/asli-mobil.jpg", false, "Diambil di Georgia, 2014. Pantulan di kaca dan debu di mobilnya wajar."),
+    ("/docs/media/ai-pejabat.jpg", true, "Pin di jasnya cuma gumpalan kuning tanpa lambang, dan telepon di pojok kiri bawah menyatu dengan meja."),
+    ("/docs/media/asli-jalan.jpg", false, "Diambil di Kutaisi, Georgia, 2014. Tulisan di payung itu huruf Georgia sungguhan, dan orang-orang di belakang bentuknya utuh."))
   block(breakable: false)[
     #heading(level: 2, "Asli atau AI?")
     #if kunci [Tiga foto asli dan tiga gambar buatan AI.] else [Untuk setiap gambar, tentukan apakah itu foto asli atau buatan AI, lalu tulis alasanmu.]

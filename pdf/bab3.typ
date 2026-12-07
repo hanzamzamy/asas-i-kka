@@ -172,10 +172,10 @@ Selain itu, jangan langsung percaya konten di internet sebelum dicek. Hoaks bias
 Semua gambar di bawah ini benar-benar buatan AI. Yang atas dibuat beberapa tahun lalu, yang bawah dibuat tahun 2025.
 #v(4pt)
 #grid(columns: (1fr, 1fr), column-gutter: 14pt, row-gutter: 12pt,
-  foto("/web/media/ai-stylegan.jpg", "StyleGAN2, sekitar 2020", [Wajahnya meyakinkan, tapi pinggirannya berantakan. Ada gumpalan aneh di kedua pojok bawah dan garis nyasar di atas kepala.]),
-  foto("/web/media/vid-anjing.jpg", "Potongan video Runway Gen-2, 2023", [Di videonya, kepala anjing bergoyang tanpa sebab dan mulutnya tidak membentuk kata apa pun.]),
-  foto("/web/media/ai-jas.jpg", "ChatGPT, 2025", [Hampir tidak ada yang janggal. Dari gambarnya saja, foto ini nyaris mustahil ditebak.]),
-  foto("/web/media/bodycam-1.jpg", "Potongan video Sora, 2025", [Rekaman kamera polisi palsu. Satu-satunya petunjuk adalah jam di pojok kanan atas yang melompat mundur, dan tanda air Sora di kiri bawah.]))
+  foto("/docs/media/ai-stylegan.jpg", "StyleGAN2, sekitar 2020", [Wajahnya meyakinkan, tapi pinggirannya berantakan. Ada gumpalan aneh di kedua pojok bawah dan garis nyasar di atas kepala.]),
+  foto("/docs/media/vid-anjing.jpg", "Potongan video Runway Gen-2, 2023", [Di videonya, kepala anjing bergoyang tanpa sebab dan mulutnya tidak membentuk kata apa pun.]),
+  foto("/docs/media/ai-jas.jpg", "ChatGPT, 2025", [Hampir tidak ada yang janggal. Dari gambarnya saja, foto ini nyaris mustahil ditebak.]),
+  foto("/docs/media/bodycam-1.jpg", "Potongan video Sora, 2025", [Rekaman kamera polisi palsu. Satu-satunya petunjuk adalah jam di pojok kanan atas yang melompat mundur, dan tanda air Sora di kiri bawah.]))
 #v(4pt)
 Makin baru AI-nya, makin sedikit ciri yang kelihatan. Ciri-ciri di atas tetap berguna, tapi cara yang paling bisa diandalkan adalah mengecek siapa yang pertama kali mengunggah dan apakah sumber resmi memberitakan hal yang sama. \
 #text(7.5pt, fill: muted)[Sumber: Wikimedia Commons. Domain publik, kecuali video anjing (Lwneal, CC BY-SA 4.0).]
