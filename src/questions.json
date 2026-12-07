@@ -1,0 +1,2507 @@
+{
+ "mc": [
+  {
+   "set": "asli",
+   "kisi": 1,
+   "q": "Perhatikan kode berikut. Output dari kode tersebut adalah ....",
+   "code": "poin = 65\nprint(60 < poin < 70)",
+   "opts": [
+    "False",
+    "65",
+    "Error",
+    "True"
+   ],
+   "ans": 3,
+   "exp": "Angka 65 ada di antara 60 dan 70, jadi kedua perbandingan benar dan hasilnya True. Pilihan 65 menjebak orang yang mengira print akan menampilkan isi variabelnya.",
+   "run": true,
+   "id": "asli-0"
+  },
+  {
+   "set": "asli",
+   "kisi": 2,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "skor_lomba = 62\nsudah_latihan = False\nif skor_lomba >= 70:\n    print(\"Masuk final\")\nelse:\n    if sudah_latihan:\n        print(\"Ikut latihan ulang\")\n    else:\n        print(\"Gugur\")",
+   "opts": [
+    "Gugur",
+    "Masuk final",
+    "Ikut latihan ulang",
+    "Error"
+   ],
+   "ans": 0,
+   "exp": "Skor 62 tidak sampai 70, jadi program masuk ke else. Di dalamnya, sudah_latihan bernilai False, sehingga yang dicetak adalah Gugur.",
+   "run": true,
+   "id": "asli-1"
+  },
+  {
+   "set": "asli",
+   "kisi": 3,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "buku = [\"Novel\", \"Komik\"]\nbuku.append(\"Kamus\")\nprint(buku)",
+   "opts": [
+    "['Kamus', 'Novel', 'Komik']",
+    "['Novel', 'Komik', 'Kamus']",
+    "['Novel', 'Komik']",
+    "Error"
+   ],
+   "ans": 1,
+   "exp": "append selalu menaruh data baru di paling belakang, jadi Kamus masuk setelah Komik. Kalau kamu memilih list yang tidak berisi Kamus, kamu lupa bahwa append mengubah list-nya.",
+   "run": true,
+   "id": "asli-2"
+  },
+  {
+   "set": "asli",
+   "kisi": 4,
+   "q": "Koperasi sekolah memakai kode diskon berikut. Seorang siswa berbelanja Rp450.000. Pernyataan yang paling tepat adalah ....",
+   "code": "if total > 200000:\n    diskon = 0.10 * total\nelif total > 400000:\n    diskon = 0.25 * total\nelse:\n    diskon = 0",
+   "opts": [
+    "Program mengalami runtime error.",
+    "Siswa tidak mendapat diskon.",
+    "Siswa mendapat diskon 10%, padahal seharusnya 25%, karena kondisi pertama sudah terpenuhi sehingga kondisi kedua tidak pernah dicek.",
+    "Siswa mendapat diskon 25% karena belanjanya lebih dari Rp400.000."
+   ],
+   "ans": 2,
+   "exp": "Belanja 450.000 sudah lebih dari 200.000, jadi syarat pertama langsung True dan elif di bawahnya tidak pernah diperiksa. Programnya tidak error, hanya hasilnya salah. Syarat yang paling besar seharusnya ditaruh di atas.",
+   "run": false,
+   "id": "asli-3"
+  },
+  {
+   "set": "asli",
+   "kisi": 5,
+   "q": "Manakah yang merupakan metode pada list?",
+   "code": null,
+   "opts": [
+    ".append()",
+    "len()",
+    "print()",
+    "int()"
+   ],
+   "ans": 0,
+   "exp": "Metode ditulis setelah titik, seperti daftar.append(5). Sementara len, print, dan int berdiri sendiri, jadi ketiganya fungsi bawaan.",
+   "run": false,
+   "id": "asli-4"
+  },
+  {
+   "set": "asli",
+   "kisi": 6,
+   "q": "Pesan \"Lambat\" akan muncul jika ....",
+   "code": "if waktu <= 10:\n    print(\"Cepat\")\nelif waktu <= 20:\n    print(\"Sedang\")\nelse:\n    print(\"Lambat\")",
+   "opts": [
+    "waktu ≤ 10",
+    "waktu ≤ 20",
+    "waktu < 10",
+    "waktu > 20"
+   ],
+   "ans": 3,
+   "exp": "else baru jalan kalau semua syarat di atasnya gagal. Waktunya harus tidak sampai 10 dan juga tidak sampai 20, artinya lebih dari 20.",
+   "run": false,
+   "id": "asli-5"
+  },
+  {
+   "set": "asli",
+   "kisi": 7,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "skor = [88, 45, 72]\nskor.sort()\nprint(skor)",
+   "opts": [
+    "[88, 72, 45]",
+    "[45, 72, 88]",
+    "[72, 45, 88]",
+    "[88, 45, 72]"
+   ],
+   "ans": 1,
+   "exp": "sort mengurutkan dari yang terkecil, jadi hasilnya 45, 72, 88. Urutan dari besar ke kecil hanya terjadi kalau ditulis sort(reverse=True).",
+   "run": true,
+   "id": "asli-6"
+  },
+  {
+   "set": "asli",
+   "kisi": 8,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "umur = 14\nif umur >= 17:\n    print(\"Dewasa\")\nelse:\n    if umur >= 12:\n        print(\"Remaja\")\n    else:\n        print(\"Anak\")",
+   "opts": [
+    "Dewasa",
+    "Anak",
+    "Remaja",
+    "Error"
+   ],
+   "ans": 2,
+   "exp": "14 tidak sampai 17, jadi program masuk ke else. Di dalamnya, 14 sudah lebih dari atau sama dengan 12, sehingga yang tercetak Remaja. Anak hanya muncul kalau umurnya di bawah 12.",
+   "run": true,
+   "id": "asli-7"
+  },
+  {
+   "set": "asli",
+   "kisi": 9,
+   "q": "Isi daftar setelah baris kedua adalah ....",
+   "code": "daftar = [4, 7, 2]\ndaftar.remove(7)\nprint(daftar)",
+   "opts": [
+    "[4, 2]",
+    "[4, 7, 2]",
+    "[7, 2]",
+    "[4, 2, 7]"
+   ],
+   "ans": 0,
+   "exp": "remove(7) mencari angka 7 di dalam list lalu membuangnya, hasilnya [4, 2]. Angka 7 di situ bukan posisi. List ini bahkan cuma punya tiga isi.",
+   "run": true,
+   "id": "asli-8"
+  },
+  {
+   "set": "asli",
+   "kisi": 10,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "daftar = [6, 3, 6, 9]\ndaftar.remove(6)\nprint(daftar)",
+   "opts": [
+    "[3, 9]",
+    "[6, 3, 9]",
+    "[6, 3, 6, 9]",
+    "[3, 6, 9]"
+   ],
+   "ans": 3,
+   "exp": "Ada dua angka 6, tetapi remove berhenti setelah membuang yang pertama dari kiri. Angka 6 yang kedua tetap ada, jadi hasilnya [3, 6, 9].",
+   "run": true,
+   "id": "asli-9"
+  },
+  {
+   "set": "asli",
+   "kisi": 11,
+   "q": "Kode manakah yang menyebabkan syntax error?",
+   "code": null,
+   "opts": [
+    "print(\"Hai\")",
+    "if nilai => 5:",
+    "total = 2 * 4",
+    "harga = 3000"
+   ],
+   "ans": 1,
+   "exp": "Python tidak mengenal tanda =>. Yang benar >=, tanda lebih besar dulu baru sama dengan. Tiga pilihan lainnya ditulis dengan benar.",
+   "run": false,
+   "id": "asli-10"
+  },
+  {
+   "set": "asli",
+   "kisi": 12,
+   "q": "Kasir harus memberi kembalian Rp165.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Dengan strategi greedy, jumlah lembar paling sedikit adalah ....",
+   "code": null,
+   "opts": [
+    "3 lembar",
+    "5 lembar",
+    "4 lembar",
+    "6 lembar"
+   ],
+   "ans": 2,
+   "exp": "Dari 165 ribu, ambil 100 dan sisanya 65. Ambil 50, sisa 15. Pecahan 20 tidak muat, jadi ambil 10, sisa 5. Terakhir ambil 5. Semuanya 4 lembar.",
+   "run": false,
+   "id": "asli-11"
+  },
+  {
+   "set": "asli",
+   "kisi": 13,
+   "q": "Jenis bug pada kode tersebut adalah ....",
+   "code": "nama = \"Rian\"\nhasil = nama - 1",
+   "opts": [
+    "runtime error",
+    "syntax error",
+    "logical error",
+    "tidak ada bug"
+   ],
+   "ans": 0,
+   "exp": "Penulisannya benar, jadi bukan syntax error. Masalahnya baru muncul waktu dijalankan, karena teks tidak bisa dikurangi angka. Python menampilkan TypeError, yang termasuk runtime error.",
+   "run": false,
+   "id": "asli-12"
+  },
+  {
+   "set": "asli",
+   "kisi": 14,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "def cek_lomba(poin):\n    if poin >= 80:\n        return \"lolos\"\n    else:\n        return \"gagal\"\npeserta = [{\"nama\": \"Rafi\", \"poin\": 85}, {\"nama\": \"Nadia\", \"poin\": 70}]\nlolos = []\nfor p in peserta:\n    hasil = cek_lomba(p[\"poin\"])\n    if hasil != \"gagal\":\n        lolos.append(p[\"nama\"])\nprint(lolos)",
+   "opts": [
+    "['Nadia']",
+    "[]",
+    "['Rafi', 'Nadia']",
+    "['Rafi']"
+   ],
+   "ans": 3,
+   "exp": "Rafi punya 85 poin, jadi hasilnya lolos dan namanya masuk list. Nadia hanya 70, hasilnya gagal, jadi tidak ikut dimasukkan. List akhirnya cuma berisi Rafi.",
+   "run": true,
+   "id": "asli-13"
+  },
+  {
+   "set": "asli",
+   "kisi": 15,
+   "q": "Istilah untuk menyebut kesalahan dalam program adalah ....",
+   "code": null,
+   "opts": [
+    "debug",
+    "bug",
+    "byte",
+    "bitmap"
+   ],
+   "ans": 1,
+   "exp": "Bug adalah kesalahan di dalam program. Debug adalah kegiatan membetulkannya, jadi jangan sampai tertukar. Byte dan bitmap tidak ada hubungannya dengan kesalahan.",
+   "run": false,
+   "id": "asli-14"
+  },
+  {
+   "set": "asli",
+   "kisi": 16,
+   "q": "Jumlah kata \"Halo\" yang tercetak adalah ....",
+   "code": "for i in range(2):\n    for j in range(3):\n        print(\"Halo\")",
+   "opts": [
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "ans": 2,
+   "exp": "Loop luar berputar 2 kali, dan setiap putarannya loop dalam jalan 3 kali. Jadi Halo dicetak 2 × 3 = 6 kali. Angkanya dikali, bukan dijumlah.",
+   "run": false,
+   "id": "asli-15"
+  },
+  {
+   "set": "asli",
+   "kisi": 17,
+   "q": "Kembalian Rp75.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Jumlah lembar paling sedikit dengan greedy adalah ....",
+   "code": null,
+   "opts": [
+    "3 lembar",
+    "2 lembar",
+    "4 lembar",
+    "5 lembar"
+   ],
+   "ans": 0,
+   "exp": "Pecahan 100 tidak muat untuk 75 ribu, jadi mulai dari 50, sisanya 25. Ambil 20, sisa 5. Pecahan 10 tidak muat, jadi ambil 5. Totalnya 3 lembar.",
+   "run": false,
+   "id": "asli-16"
+  },
+  {
+   "set": "asli",
+   "kisi": 18,
+   "q": "Jika pecahan disusun dari yang TERKECIL (Rp5.000, Rp10.000, Rp20.000, Rp50.000, Rp100.000) lalu kembalian Rp230.000 dihitung dengan cara yang sama, jumlah lembarnya adalah ....",
+   "code": null,
+   "opts": [
+    "23 lembar",
+    "5 lembar",
+    "230 lembar",
+    "46 lembar"
+   ],
+   "ans": 3,
+   "exp": "Karena 5.000 diperiksa paling awal, seluruh kembalian langsung dihabiskan dengan pecahan itu. 230.000 dibagi 5.000 hasilnya 46 lembar. Boros sekali, dan itulah alasan pecahan biasanya diurutkan dari yang besar.",
+   "run": false,
+   "id": "asli-17"
+  },
+  {
+   "set": "asli",
+   "kisi": 19,
+   "q": "Ketika program menampilkan pesan error, langkah pertama yang paling tepat adalah ....",
+   "code": null,
+   "opts": [
+    "menghapus seluruh kode dan menulis ulang",
+    "membaca pesan error dengan cermat untuk mengetahui jenis error dan barisnya",
+    "mengabaikan pesan error",
+    "meminta teman mengerjakan programnya"
+   ],
+   "ans": 1,
+   "exp": "Pesan error sudah menyebutkan jenis kesalahan dan nomor barisnya, jadi itu petunjuk pertama yang paling berguna. Menulis ulang semua kode hanya membuang waktu.",
+   "run": false,
+   "id": "asli-18"
+  },
+  {
+   "set": "asli",
+   "kisi": 20,
+   "q": "Untuk data [9, 4, 6, 1], bagian kiri pada pemanggilan pertama adalah ....",
+   "code": "def maksimum(data):\n    if len(data) == 1:\n        return data[0]\n    else:\n        tengah = len(data) // 2\n        kiri = maksimum(data[:tengah])\n        kanan = maksimum(data[tengah:])\n        return kiri if kiri > kanan else kanan",
+   "opts": [
+    "[9, 4]",
+    "[9]",
+    "[6, 1]",
+    "[4, 6]"
+   ],
+   "ans": 0,
+   "exp": "Panjang list-nya 4, jadi tengah = 4 // 2 = 2. Bagian kiri adalah data[:2], yaitu dua angka pertama [9, 4]. Sedangkan [6, 1] adalah bagian kanan.",
+   "run": false,
+   "id": "asli-19"
+  },
+  {
+   "set": "asli",
+   "kisi": 21,
+   "q": "Tanda # pada kode Python digunakan untuk ....",
+   "code": null,
+   "opts": [
+    "membuat variabel baru",
+    "mengulang perintah",
+    "menonaktifkan kode sementara (komentar) agar lebih mudah mencari kesalahan",
+    "menghitung penjumlahan"
+   ],
+   "ans": 2,
+   "exp": "Python melewati semua tulisan setelah tanda #. Karena itu # dipakai untuk menulis catatan, atau untuk mematikan sebuah baris sementara waktu sambil mencari bug.",
+   "run": false,
+   "id": "asli-20"
+  },
+  {
+   "set": "asli",
+   "kisi": 22,
+   "q": "Pelanggan berbelanja Rp180.000. Total bayarnya adalah ....",
+   "code": "if belanja > 500000:\n    diskon = 0.20 * belanja\nelif belanja > 300000:\n    diskon = 0.15 * belanja\nelif belanja > 100000:\n    diskon = 0.10 * belanja\nelse:\n    diskon = 0\ntotal_bayar = belanja - diskon",
+   "opts": [
+    "Rp180.000",
+    "Rp18.000",
+    "Rp152.000",
+    "Rp162.000"
+   ],
+   "ans": 3,
+   "exp": "Belanja 180.000 tidak lebih dari 500.000, juga tidak lebih dari 300.000, tetapi lebih dari 100.000. Diskonnya 10%, yaitu 18.000, jadi yang dibayar 162.000. Rp18.000 itu diskonnya, bukan total bayarnya.",
+   "run": false,
+   "id": "asli-21"
+  },
+  {
+   "set": "asli",
+   "kisi": 23,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "daftar = [\"Dani\", \"Eka\", \"Fajar\"]\ndaftar.remove(\"Eka\")\nprint(daftar)",
+   "opts": [
+    "['Eka', 'Fajar']",
+    "['Dani', 'Fajar']",
+    "['Dani', 'Eka']",
+    "['Dani', 'Eka', 'Fajar']"
+   ],
+   "ans": 1,
+   "exp": "remove(\"Eka\") hanya membuang Eka, dan urutan nama lainnya tidak berubah. Hasilnya ['Dani', 'Fajar'].",
+   "run": true,
+   "id": "asli-22"
+  },
+  {
+   "set": "asli",
+   "kisi": 24,
+   "q": "Mengapa pada program kembalian pecahan diurutkan dari yang terbesar?",
+   "code": null,
+   "opts": [
+    "agar program tidak perlu variabel",
+    "agar program lebih lambat",
+    "agar jumlah lembar kembalian sedikit",
+    "agar kembalian dicetak sebagai tulisan"
+   ],
+   "ans": 2,
+   "exp": "Kalau pecahan besar diambil lebih dulu, setiap lembar mengurangi sisa sebanyak mungkin, sehingga lembar yang dibutuhkan paling sedikit. Tujuannya supaya hemat lembar, bukan supaya program cepat atau tampilannya bagus.",
+   "run": false,
+   "id": "asli-23"
+  },
+  {
+   "set": "asli",
+   "kisi": 25,
+   "q": "Proses mencari dan memperbaiki kesalahan dalam kode disebut ....",
+   "code": null,
+   "opts": [
+    "debugging",
+    "compiling",
+    "looping",
+    "printing"
+   ],
+   "ans": 0,
+   "exp": "Mencari lalu membetulkan kesalahan disebut debugging. Compiling artinya menerjemahkan kode, looping mengulang, dan printing mencetak.",
+   "run": false,
+   "id": "asli-24"
+  },
+  {
+   "set": "asli",
+   "kisi": 26,
+   "q": "Fungsi maksimum dipanggil dengan maksimum([2, 7, 4]). Jumlah pemanggilan fungsi dari awal sampai selesai (termasuk yang pertama) adalah ....",
+   "code": "def maksimum(data):\n    if len(data) == 1:\n        return data[0]\n    else:\n        tengah = len(data) // 2\n        kiri = maksimum(data[:tengah])\n        kanan = maksimum(data[tengah:])\n        return kiri if kiri > kanan else kanan",
+   "opts": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": 2,
+   "exp": "Gambar dulu pemanggilannya. [2, 7, 4] dibelah jadi [2] dan [7, 4], lalu [7, 4] dibelah lagi jadi [7] dan [4]. Ada 5 kotak, jadi fungsinya dipanggil 5 kali. Rumus cepatnya 2n − 1 dengan n banyaknya angka.",
+   "run": false,
+   "id": "asli-25"
+  },
+  {
+   "set": "asli",
+   "kisi": 27,
+   "q": "Kembalian Rp130.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Jumlah lembar paling sedikit dengan greedy adalah ....",
+   "code": null,
+   "opts": [
+    "2 lembar",
+    "4 lembar",
+    "5 lembar",
+    "3 lembar"
+   ],
+   "ans": 3,
+   "exp": "Dari 130 ribu, ambil 100 dan sisanya 30. Pecahan 50 tidak muat, jadi ambil 20, sisa 10, lalu ambil 10. Semuanya 3 lembar.",
+   "run": false,
+   "id": "asli-26"
+  },
+  {
+   "set": "asli",
+   "kisi": 28,
+   "q": "Program ini ingin menghitung (4 + 5) × 2, tetapi hasilnya 14. Jenis bug pada kode tersebut adalah ....",
+   "code": "hasil = 4 + 5 * 2\nprint(hasil)",
+   "opts": [
+    "syntax error",
+    "logical error",
+    "runtime error",
+    "tidak ada bug"
+   ],
+   "ans": 1,
+   "exp": "Perkalian dikerjakan lebih dulu, jadi 5 * 2 = 10, lalu ditambah 4 menjadi 14. Program tidak error, tapi hasilnya bukan yang diinginkan, jadi ini logical error. Seharusnya ditulis (4 + 5) * 2.",
+   "run": false,
+   "id": "asli-27"
+  },
+  {
+   "set": "asli",
+   "kisi": 29,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "def hitung(a, b):\n    return a * 2 + b\nprint(hitung(3, 4))",
+   "opts": [
+    "10",
+    "7",
+    "11",
+    "Error"
+   ],
+   "ans": 0,
+   "exp": "Waktu dipanggil, a berisi 3 dan b berisi 4. Perkalian dikerjakan dulu, 3 × 2 = 6, lalu ditambah 4 menjadi 10. Kalau kamu mendapat 7, kamu lupa mengalikan a dengan 2.",
+   "run": true,
+   "id": "asli-28"
+  },
+  {
+   "set": "asli",
+   "kisi": 30,
+   "q": "Kembalian Rp260.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Dengan greedy, jumlah lembar paling sedikit adalah ....",
+   "code": null,
+   "opts": [
+    "5 lembar",
+    "3 lembar",
+    "4 lembar",
+    "6 lembar"
+   ],
+   "ans": 2,
+   "exp": "Dari 260 ribu, ambil 100 dua kali sehingga sisanya 60. Ambil 50, sisa 10, lalu ambil 10. Pecahan yang sama memang boleh dipakai lebih dari sekali. Totalnya 4 lembar.",
+   "run": false,
+   "id": "asli-29"
+  },
+  {
+   "set": "asli",
+   "kisi": 31,
+   "q": "Pernyataan yang tepat tentang penyalahgunaan data pribadi adalah ....",
+   "code": null,
+   "opts": [
+    "Data pribadi selalu dihapus otomatis setelah diunggah.",
+    "Data pribadi tidak pernah disalahgunakan jika akunnya dilindungi.",
+    "Data pribadi yang bocor dapat dipakai untuk mengajukan pinjaman online atas nama korban.",
+    "Data pribadi selalu aman karena disimpan di server resmi."
+   ],
+   "ans": 2,
+   "exp": "Data pribadi yang bocor bisa dipakai orang lain untuk mengajukan pinjol atas nama korban. Pilihan lain memakai kata selalu atau tidak pernah, dan janji seperti itu tidak bisa dipegang.",
+   "run": false,
+   "id": "asli-30"
+  },
+  {
+   "set": "asli",
+   "kisi": 32,
+   "q": "Dina menerima email atas nama bank: \"Akun Anda diblokir. Segera klik tautan ini dan masukkan data rekening.\" Ancaman ini adalah ....",
+   "code": null,
+   "opts": [
+    "Phishing",
+    "Ransomware",
+    "Deepfake",
+    "Malware"
+   ],
+   "ans": 0,
+   "exp": "Semua tanda phishing ada di sini. Pesannya mengaku dari bank, membuat panik dengan ancaman akun diblokir, menyertakan tautan, dan meminta data rekening. Ransomware mengunci file, sedangkan deepfake berupa video atau gambar palsu.",
+   "run": false,
+   "id": "asli-31"
+  },
+  {
+   "set": "asli",
+   "kisi": 33,
+   "q": "Data: (1) Nomor HP (2) Riwayat penyakit asma (3) Tanggal lahir (4) Data sidik jari. Data pribadi SPESIFIK ditunjukkan oleh ....",
+   "code": null,
+   "opts": [
+    "(1) dan (3)",
+    "(1) dan (2)",
+    "(3) dan (4)",
+    "(2) dan (4)"
+   ],
+   "ans": 3,
+   "exp": "Riwayat asma termasuk data kesehatan, dan sidik jari termasuk data biometrik. Keduanya data spesifik. Nomor HP dan tanggal lahir termasuk data umum.",
+   "run": false,
+   "id": "asli-32"
+  },
+  {
+   "set": "asli",
+   "kisi": 34,
+   "q": "Di aplikasi chat dengan enkripsi end-to-end, pesan hanya bisa dibaca oleh ....",
+   "code": null,
+   "opts": [
+    "Admin server game",
+    "Pengirim dan penerima pesan",
+    "Penyedia wifi sekolah",
+    "Pemilik server aplikasi"
+   ],
+   "ans": 1,
+   "exp": "Pada enkripsi end-to-end, pesan dikunci di HP pengirim dan baru dibuka di HP penerima. Server, admin, dan penyedia wifi hanya bisa melihat kode acak.",
+   "run": false,
+   "id": "asli-33"
+  },
+  {
+   "set": "asli",
+   "kisi": 35,
+   "q": "Tujuan utama enkripsi adalah ....",
+   "code": null,
+   "opts": [
+    "Melindungi data agar hanya bisa dibaca pihak yang memiliki kunci",
+    "Menyebarkan data ke banyak orang",
+    "Menghapus jejak digital",
+    "Mempercepat internet"
+   ],
+   "ans": 0,
+   "exp": "Enkripsi mengacak data supaya hanya orang yang memegang kuncinya yang bisa membaca. Enkripsi tidak mempercepat internet dan tidak menghapus jejak digital.",
+   "run": false,
+   "id": "asli-34"
+  },
+  {
+   "set": "asli",
+   "kisi": 36,
+   "q": "Kata MAKAN dienkripsi dengan sandi Caesar geser 3 ke kanan. Hasilnya ....",
+   "code": null,
+   "opts": [
+    "PDNDM",
+    "LZJZL",
+    "PDNDQ",
+    "NBLBQ"
+   ],
+   "ans": 2,
+   "exp": "Setiap huruf digeser tiga ke kanan. M jadi P, A jadi D, K jadi N, A jadi D, dan N jadi Q, sehingga hasilnya PDNDQ. PDNDM keliru karena huruf terakhirnya belum digeser.",
+   "run": false,
+   "id": "asli-35"
+  },
+  {
+   "set": "asli",
+   "kisi": 37,
+   "q": "Pernyataan yang TIDAK tepat mengenai rekayasa sosial adalah ....",
+   "code": null,
+   "opts": [
+    "Tujuannya mencuri info sensitif seperti kata sandi/PIN.",
+    "Pesannya sering mendesak korban segera bertindak.",
+    "Pelaku sering berpura-pura menjadi institusi tepercaya.",
+    "Serangan ini hanya bisa terjadi melalui email."
+   ],
+   "ans": 3,
+   "exp": "Rekayasa sosial tidak harus lewat email. Pelaku bisa menelepon, mengirim chat, atau bahkan datang langsung. Tiga pernyataan lainnya benar.",
+   "run": false,
+   "id": "asli-36"
+  },
+  {
+   "set": "asli",
+   "kisi": 38,
+   "q": "Fungsi verifikasi dua langkah (2FA) adalah ....",
+   "code": null,
+   "opts": [
+    "Mempercepat unggah foto",
+    "Menambah lapisan keamanan setelah password",
+    "Menghapus riwayat login",
+    "Menyimpan password di server"
+   ],
+   "ans": 1,
+   "exp": "2FA menambahkan langkah kedua setelah password, biasanya kode OTP yang dikirim ke HP. Fitur ini tidak ada hubungannya dengan kecepatan unggah atau riwayat login.",
+   "run": false,
+   "id": "asli-37"
+  },
+  {
+   "set": "asli",
+   "kisi": 39,
+   "q": "Prinsip pertama dalam kampanye Stop, Think, Connect adalah ....",
+   "code": null,
+   "opts": [
+    "Berhenti dan berpikir dulu",
+    "Klik sebelum berpikir",
+    "Bagikan informasi sebanyak mungkin",
+    "Bertindak langsung"
+   ],
+   "ans": 0,
+   "exp": "Kampanye ini dimulai dengan Stop, yaitu berhenti sejenak dan berpikir sebelum mengklik. Tiga pilihan lainnya malah kebalikan dari prinsip tersebut.",
+   "run": false,
+   "id": "asli-38"
+  },
+  {
+   "set": "asli",
+   "kisi": 40,
+   "q": "Yang BUKAN ciri video deepfake adalah ....",
+   "code": null,
+   "opts": [
+    "Bibir tidak sinkron dengan suara",
+    "Ekspresi wajah kaku",
+    "Suara jelas dan latar belakang tampak wajar",
+    "Pencahayaan wajah tidak konsisten"
+   ],
+   "ans": 2,
+   "exp": "Perhatikan kata BUKAN di soal. Bibir yang tidak sinkron, ekspresi kaku, dan cahaya yang janggal adalah ciri deepfake. Suara jelas dengan latar yang wajar justru ciri video asli.",
+   "run": false,
+   "id": "asli-39"
+  },
+  {
+   "set": "asli",
+   "kisi": 41,
+   "q": "Pesan di grup gaming: \"Selamat! Kamu dapat voucher game. Kirim nama lengkap, alamat, dan nomor HP.\" Tindakan paling tepat ....",
+   "code": null,
+   "opts": [
+    "Mengirim data karena hadiahnya menarik",
+    "Tidak mengirim data, lalu melaporkan dan menghapus pesan",
+    "Mengirim data palsu saja",
+    "Meneruskan pesan ke semua anggota grup"
+   ],
+   "ans": 1,
+   "exp": "Hadiah yang datang tiba-tiba lalu meminta data pribadi adalah tanda penipuan. Mengirim data palsu tetap berarti meladeni penipu, dan meneruskan pesannya bisa membuat teman ikut jadi korban.",
+   "run": false,
+   "id": "asli-40"
+  },
+  {
+   "set": "asli",
+   "kisi": 42,
+   "q": "Foto sekolah tampak realistis, tetapi jendela di satu lantai letaknya tidak beraturan dan saling bertabrakan. Petunjuk paling tepat bahwa foto ini buatan AI ....",
+   "code": null,
+   "opts": [
+    "Ukuran file besar",
+    "Resolusi sangat tinggi",
+    "Warna terlalu cerah",
+    "Adanya detail objek yang tidak masuk akal"
+   ],
+   "ans": 3,
+   "exp": "AI sering kesulitan menjaga detail tetap masuk akal, misalnya jendela, jari, atau tulisan. Ukuran file, resolusi, dan warna tidak membuktikan apa pun.",
+   "run": false,
+   "id": "asli-41"
+  },
+  {
+   "set": "asli",
+   "kisi": 43,
+   "q": "(1) Phishing (2) Chatbot palsu (3) Malware (4) Deepfake. Ancaman yang menggunakan AI ditunjukkan oleh ....",
+   "code": null,
+   "opts": [
+    "(2) dan (4)",
+    "(1) dan (3)",
+    "(1) dan (2)",
+    "(3) dan (4)"
+   ],
+   "ans": 0,
+   "exp": "Chatbot palsu dan deepfake memang dibuat dengan AI. Phishing dan malware bisa saja dibantu AI, tetapi pada dasarnya tidak harus, jadi keduanya bukan jawaban yang paling tepat.",
+   "run": false,
+   "id": "asli-42"
+  },
+  {
+   "set": "asli",
+   "kisi": 44,
+   "q": "Yang BUKAN cara aman berselancar di internet adalah ....",
+   "code": null,
+   "opts": [
+    "Kata sandi berbeda di tiap akun",
+    "Mengaktifkan verifikasi dua langkah",
+    "Menyimpan PIN di catatan ponsel lalu membagikannya ke grup chat",
+    "Berhati-hati memakai WiFi publik"
+   ],
+   "ans": 2,
+   "exp": "Perhatikan kata BUKAN di soal. Tiga pilihan lainnya kebiasaan yang aman, sedangkan membagikan PIN ke grup chat sama saja dengan membuka rahasia ke banyak orang.",
+   "run": false,
+   "id": "asli-43"
+  },
+  {
+   "set": "asli",
+   "kisi": 45,
+   "q": "Aplikasi gim mengumpulkan lokasi pemain dan menjualnya ke perusahaan iklan tanpa pemberitahuan; pemain tidak diberi pilihan menolak. Prinsip FIPPs yang paling dilanggar ....",
+   "code": null,
+   "opts": [
+    "Access",
+    "Notice dan Choice",
+    "Integrity & Security",
+    "Tidak ada"
+   ],
+   "ans": 1,
+   "exp": "Lokasi dijual tanpa pemberitahuan, jadi Notice dilanggar. Pemain juga tidak bisa menolak, jadi Choice ikut dilanggar. Access menyangkut melihat atau membetulkan data, dan itu tidak dibahas di soal.",
+   "run": false,
+   "id": "asli-44"
+  },
+  {
+   "set": "asli",
+   "kisi": 44,
+   "q": "Pernyataan yang tepat tentang hoaks adalah ....",
+   "code": null,
+   "opts": [
+    "Hoaks selalu untuk hiburan",
+    "Info lembaga resmi tak mungkin salah",
+    "Berita viral pasti benar",
+    "Hoaks dapat disebarkan untuk menipu atau memengaruhi pendapat orang"
+   ],
+   "ans": 3,
+   "exp": "Hoaks sengaja dibuat untuk menipu atau menggiring pendapat orang. Berita yang viral belum tentu benar, dan lembaga resmi pun bisa keliru, jadi tetap perlu dicek.",
+   "run": false,
+   "id": "asli-45"
+  },
+  {
+   "set": "asli",
+   "kisi": 40,
+   "q": "Di grup kelas beredar video kepala sekolah \"Ujian dibatalkan\" tanpa sumber. Langkah pertama yang tepat ....",
+   "code": null,
+   "opts": [
+    "Cek pengumuman di akun resmi sekolah atau tanya guru",
+    "Langsung bagikan",
+    "Berkomentar menebak asli/palsu",
+    "Mengabaikan tanpa cek"
+   ],
+   "ans": 0,
+   "exp": "Video tanpa sumber yang jelas bisa saja deepfake, jadi cek dulu pengumuman di akun resmi sekolah atau tanyakan ke guru. Membagikannya berarti ikut menyebar kabar yang belum tentu benar, sedangkan mengabaikan tanpa mengecek juga kurang tepat.",
+   "run": false,
+   "id": "asli-46"
+  },
+  {
+   "set": "asli",
+   "kisi": 42,
+   "q": "Ciri yang paling kuat menunjukkan gambar dibuat oleh AI ....",
+   "code": null,
+   "opts": [
+    "Resolusi tinggi",
+    "Latar hitam",
+    "Jumlah jari pada tangan tidak wajar",
+    "Ada nama fotografer"
+   ],
+   "ans": 2,
+   "exp": "AI sering salah menggambar tangan, sehingga jarinya kelebihan atau kekurangan. Resolusi tinggi, latar hitam, atau nama fotografer bukan tanda gambar buatan AI.",
+   "run": false,
+   "id": "asli-47"
+  },
+  {
+   "set": "asli",
+   "kisi": 39,
+   "q": "Dalam tahap Connect, tindakan yang tepat adalah ....",
+   "code": null,
+   "opts": [
+    "Mengirim info sebelum diperiksa",
+    "Klik tautan orang tak dikenal",
+    "Membagikan tautan ke semua kontak",
+    "Terhubung hanya dengan situs resmi, misalnya berakhiran go.id atau ac.id"
+   ],
+   "ans": 3,
+   "exp": "Pada tahap Connect, kamu baru terhubung kalau sudah yakin sumbernya resmi, misalnya situs go.id atau ac.id. Tiga pilihan lainnya tindakan yang berisiko.",
+   "run": false,
+   "id": "asli-48"
+  },
+  {
+   "set": "asli",
+   "kisi": 44,
+   "q": "Lani memakai password yang sama untuk semua akun. Risiko utamanya ....",
+   "code": null,
+   "opts": [
+    "Akun lebih lambat dibuka",
+    "Jika satu akun bocor, akun lain juga bisa dibobol",
+    "Tidak bisa pakai 2FA",
+    "Harus bayar biaya tambahan"
+   ],
+   "ans": 1,
+   "exp": "Memakai satu password untuk semua akun sama seperti memakai satu kunci untuk semua pintu. Kalau satu akun bocor, penjahat tinggal mencoba password yang sama di akun lainnya.",
+   "run": false,
+   "id": "asli-49"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 1,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "nilai = 75\nprint(70 <= nilai < 80)",
+   "opts": [
+    "75",
+    "False",
+    "True",
+    "Error"
+   ],
+   "ans": 2,
+   "exp": "Pisahkan jadi dua bagian. 70 <= 75 benar, dan 75 < 80 juga benar, jadi hasilnya True. Pilihan 75 menjebak orang yang mengira print akan menampilkan nilai variabelnya.",
+   "run": true,
+   "id": "tryout1-50"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 2,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "nilai = 80\nhadir = False\nif nilai >= 75:\n    if hadir:\n        print(\"Lulus\")\n    else:\n        print(\"Lulus bersyarat\")\nelse:\n    print(\"Remedial\")",
+   "opts": [
+    "Lulus bersyarat",
+    "Error",
+    "Lulus",
+    "Remedial"
+   ],
+   "ans": 0,
+   "exp": "Nilai 80 sudah memenuhi syarat >= 75, jadi program masuk ke if luar. Di dalamnya hadir bernilai False, sehingga yang tercetak Lulus bersyarat. Remedial ada di else luar, dan tidak pernah dijangkau.",
+   "run": true,
+   "id": "tryout1-51"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 3,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "buah = [\"apel\"]\nbuah.append(\"jeruk\")\nbuah.append(\"mangga\")\nprint(buah)",
+   "opts": [
+    "['apel', 'jeruk', 'mangga']",
+    "['apel', 'mangga', 'jeruk']",
+    "['apel', 'jeruk']",
+    "['mangga', 'jeruk', 'apel']"
+   ],
+   "ans": 0,
+   "exp": "append dipanggil dua kali secara berurutan. Jeruk masuk di belakang apel, lalu mangga masuk di belakang jeruk.",
+   "run": true,
+   "id": "tryout1-52"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 4,
+   "q": "Program nilai huruf berikut dijalankan dengan nilai = 95. Pernyataan yang paling tepat ....",
+   "code": "if nilai >= 60:\n    print(\"C\")\nelif nilai >= 80:\n    print(\"B\")\nelif nilai >= 90:\n    print(\"A\")",
+   "opts": [
+    "Output B",
+    "Program error",
+    "Output C, karena kondisi pertama sudah benar sehingga elif tidak dicek; urutan kondisi harus dari yang terbesar",
+    "Output A, karena 95 >= 90"
+   ],
+   "ans": 2,
+   "exp": "95 sudah memenuhi syarat >= 60 di baris pertama, jadi yang tercetak C dan elif di bawahnya tidak pernah dicek. Syarat >= 90 seharusnya ditaruh paling atas.",
+   "run": false,
+   "id": "tryout1-53"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 5,
+   "q": "Manakah yang BUKAN metode list?",
+   "code": null,
+   "opts": [
+    "len()",
+    ".remove()",
+    ".sort()",
+    ".append()"
+   ],
+   "ans": 0,
+   "exp": "sort, remove, dan append ditulis setelah titik, jadi ketiganya metode list. len ditulis sendiri seperti len(daftar), jadi len adalah fungsi bawaan dan bukan metode.",
+   "run": false,
+   "id": "tryout1-54"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 6,
+   "q": "Pesan \"Perak\" akan muncul jika ....",
+   "code": "if skor >= 90:\n    print(\"Emas\")\nelif skor >= 75:\n    print(\"Perak\")\nelif skor >= 60:\n    print(\"Perunggu\")\nelse:\n    print(\"Coba lagi\")",
+   "opts": [
+    "75 <= skor < 90",
+    "skor >= 75",
+    "skor >= 90",
+    "60 <= skor < 75"
+   ],
+   "ans": 0,
+   "exp": "Supaya keluar Perak, skornya harus gagal di syarat >= 90 lalu lolos di >= 75. Jadi skornya 75 sampai di bawah 90. Pilihan skor >= 75 kurang tepat, karena skor 95 akan mendapat Emas.",
+   "run": false,
+   "id": "tryout1-55"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 7,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "nama = [\"Citra\", \"Andi\", \"Budi\"]\nnama.sort()\nprint(nama)",
+   "opts": [
+    "['Budi', 'Andi', 'Citra']",
+    "['Citra', 'Budi', 'Andi']",
+    "['Citra', 'Andi', 'Budi']",
+    "['Andi', 'Budi', 'Citra']"
+   ],
+   "ans": 3,
+   "exp": "Teks diurutkan seperti di kamus, dilihat dari huruf depannya. A untuk Andi, B untuk Budi, dan C untuk Citra.",
+   "run": true,
+   "id": "tryout1-56"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 8,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "saldo = 50000\nharga = 30000\nif saldo >= harga:\n    if saldo - harga >= 25000:\n        print(\"Beli + jajan\")\n    else:\n        print(\"Beli saja\")\nelse:\n    print(\"Uang tidak cukup\")",
+   "opts": [
+    "Error",
+    "Beli + jajan",
+    "Uang tidak cukup",
+    "Beli saja"
+   ],
+   "ans": 3,
+   "exp": "Saldo 50.000 cukup untuk harga 30.000, jadi program masuk ke if luar. Sisanya 20.000, kurang dari 25.000, sehingga yang tercetak Beli saja.",
+   "run": true,
+   "id": "tryout1-57"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 9,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "warna = [\"merah\", \"hijau\", \"biru\"]\nwarna.remove(\"merah\")\nprint(warna)",
+   "opts": [
+    "['merah', 'hijau']",
+    "['hijau', 'biru']",
+    "['merah', 'biru']",
+    "['merah', 'hijau', 'biru']"
+   ],
+   "ans": 1,
+   "exp": "remove(\"merah\") membuang warna merah, lalu isi lainnya bergeser maju. Hasilnya ['hijau', 'biru'].",
+   "run": true,
+   "id": "tryout1-58"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 10,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "x = [1, 2, 1, 2]\nx.remove(2)\nprint(x)",
+   "opts": [
+    "[1, 2, 1]",
+    "[1, 2, 1, 2]",
+    "[1, 1]",
+    "[1, 1, 2]"
+   ],
+   "ans": 3,
+   "exp": "Ada dua angka 2, dan yang dibuang hanya yang pertama ketemu, yaitu yang di posisi kedua. Angka 2 di paling belakang tetap ada.",
+   "run": true,
+   "id": "tryout1-59"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 11,
+   "q": "Kode manakah yang menyebabkan syntax error?",
+   "code": null,
+   "opts": [
+    "if x == 5:",
+    "x = 5",
+    "print(\"Halo\"",
+    "nilai = [1, 2]"
+   ],
+   "ans": 2,
+   "exp": "Setiap kurung buka perlu kurung tutup. print(\"Halo\" tidak ditutup, sehingga Python tidak bisa membacanya dan muncul syntax error. Tiga pilihan lainnya ditulis dengan benar.",
+   "run": false,
+   "id": "tryout1-60"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 12,
+   "q": "Kembalian Rp185.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Dengan greedy, jumlah lembar paling sedikit adalah ....",
+   "code": null,
+   "opts": [
+    "4 lembar",
+    "6 lembar",
+    "3 lembar",
+    "5 lembar"
+   ],
+   "ans": 3,
+   "exp": "Dari 185 ribu, ambil 100 sisa 85, ambil 50 sisa 35, ambil 20 sisa 15, ambil 10 sisa 5, lalu ambil 5. Setiap pecahan terpakai sekali, jadi 5 lembar.",
+   "run": false,
+   "id": "tryout1-61"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 13,
+   "q": "Jenis bug pada kode tersebut adalah ....",
+   "code": "jumlah = 10\norang = 0\nbagian = jumlah / orang",
+   "opts": [
+    "logical error",
+    "tidak ada bug",
+    "syntax error",
+    "runtime error"
+   ],
+   "ans": 3,
+   "exp": "Kodenya ditulis dengan benar, tetapi waktu dijalankan ada pembagian dengan nol. Python berhenti dan menampilkan ZeroDivisionError, yang termasuk runtime error.",
+   "run": false,
+   "id": "tryout1-62"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 14,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "def kategori(n):\n    if n >= 75:\n        return \"tuntas\"\n    else:\n        return \"remedial\"\ndata = [{\"nama\": \"Ayu\", \"nilai\": 90},\n        {\"nama\": \"Bima\", \"nilai\": 60},\n        {\"nama\": \"Caca\", \"nilai\": 75}]\nremedial = []\nfor d in data:\n    if kategori(d[\"nilai\"]) == \"remedial\":\n        remedial.append(d[\"nama\"])\nprint(remedial)",
+   "opts": [
+    "['Bima', 'Caca']",
+    "[]",
+    "['Bima']",
+    "['Ayu', 'Caca']"
+   ],
+   "ans": 2,
+   "exp": "Ayu dapat 90 dan Caca dapat 75, keduanya tuntas karena syaratnya >= 75. Hanya Bima dengan 60 yang remedial, jadi hanya namanya yang masuk list.",
+   "run": true,
+   "id": "tryout1-63"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 15,
+   "q": "Program kalkulator menampilkan 2 + 2 = 5. Hal ini menunjukkan adanya ....",
+   "code": null,
+   "opts": [
+    "komentar",
+    "bug",
+    "debug",
+    "variabel"
+   ],
+   "ans": 1,
+   "exp": "Program berjalan, tetapi hasilnya salah, berarti ada kesalahan atau bug. Debug adalah kegiatan membetulkannya, bukan nama kesalahannya.",
+   "run": false,
+   "id": "tryout1-64"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 16,
+   "q": "Jumlah tanda \"*\" yang tercetak adalah ....",
+   "code": "for i in range(3):\n    for j in range(4):\n        print(\"*\")",
+   "opts": [
+    "3",
+    "4",
+    "12",
+    "7"
+   ],
+   "ans": 2,
+   "exp": "Loop luar berputar 3 kali dan loop dalam 4 kali, jadi bintangnya 3 × 4 = 12. Kalau kamu menjawab 7, kamu menjumlahkan padahal seharusnya mengalikan.",
+   "run": false,
+   "id": "tryout1-65"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 17,
+   "q": "Kembalian Rp45.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Jumlah lembar paling sedikit dengan greedy ....",
+   "code": null,
+   "opts": [
+    "2 lembar",
+    "5 lembar",
+    "4 lembar",
+    "3 lembar"
+   ],
+   "ans": 3,
+   "exp": "Pecahan 50 tidak muat untuk 45 ribu, jadi ambil 20 dua kali sampai sisanya 5. Pecahan 10 tidak muat, jadi ambil 5. Totalnya 3 lembar.",
+   "run": false,
+   "id": "tryout1-66"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 18,
+   "q": "Jika pecahan disusun dari yang terkecil (Rp5.000 dulu) dan kembalian Rp150.000 dihitung dengan cara greedy yang sama, jumlah lembarnya ....",
+   "code": null,
+   "opts": [
+    "15 lembar",
+    "3 lembar",
+    "30 lembar",
+    "2 lembar"
+   ],
+   "ans": 2,
+   "exp": "Kalau 5.000 diproses lebih dulu, seluruh kembalian langsung dihabiskan dengan pecahan itu. 150.000 dibagi 5.000 hasilnya 30 lembar, dan pecahan lain tidak sempat dipakai.",
+   "run": false,
+   "id": "tryout1-67"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 19,
+   "q": "Program berhenti dan menampilkan: NameError: name 'totl' is not defined (line 7). Langkah pertama yang tepat ....",
+   "code": null,
+   "opts": [
+    "Menambah komentar di semua baris",
+    "Menulis ulang seluruh program",
+    "Mengganti semua nama variabel",
+    "Membaca pesan error lalu memeriksa baris 7"
+   ],
+   "ans": 3,
+   "exp": "Pesannya sudah menyebutkan jenis kesalahan, NameError, dan letaknya di baris 7. Buka baris itu dulu, kemungkinan besar ada nama variabel yang salah ketik.",
+   "run": false,
+   "id": "tryout1-68"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 20,
+   "q": "Fungsi maksimum dipanggil dengan data [5, 8, 3, 7, 2, 6]. Bagian KANAN pada pemanggilan pertama adalah ....",
+   "code": "def maksimum(data):\n    if len(data) == 1:\n        return data[0]\n    else:\n        tengah = len(data) // 2\n        kiri = maksimum(data[:tengah])\n        kanan = maksimum(data[tengah:])\n        return kiri if kiri > kanan else kanan",
+   "opts": [
+    "[7, 2, 6]",
+    "[3, 7, 2, 6]",
+    "[2, 6]",
+    "[5, 8, 3]"
+   ],
+   "ans": 0,
+   "exp": "List-nya berisi 6 angka, jadi tengah = 6 // 2 = 3. Bagian kanan adalah data[3:], mulai dari posisi 3 (dihitung dari 0), yaitu [7, 2, 6]. Sedangkan [5, 8, 3] adalah bagian kiri.",
+   "run": false,
+   "id": "tryout1-69"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 21,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "# print(\"tes\")\nprint(\"Halo\")",
+   "opts": [
+    "Error",
+    "tes\nHalo",
+    "tes",
+    "Halo"
+   ],
+   "ans": 3,
+   "exp": "Baris pertama diawali #, jadi dilewati. Hanya print(\"Halo\") yang dijalankan. Kalau kamu memilih yang ada tulisan tes, kamu mengira komentar ikut dijalankan.",
+   "run": true,
+   "id": "tryout1-70"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 22,
+   "q": "Pelanggan berbelanja Rp400.000. Total bayarnya ....",
+   "code": "if belanja > 500000:\n    diskon = 0.20 * belanja\nelif belanja > 300000:\n    diskon = 0.15 * belanja\nelif belanja > 100000:\n    diskon = 0.10 * belanja\nelse:\n    diskon = 0\ntotal_bayar = belanja - diskon",
+   "opts": [
+    "Rp320.000",
+    "Rp360.000",
+    "Rp400.000",
+    "Rp340.000"
+   ],
+   "ans": 3,
+   "exp": "Belanja 400.000 tidak lebih dari 500.000, tetapi lebih dari 300.000, jadi diskonnya 15%. Itu 60.000, sehingga yang dibayar 340.000.",
+   "run": false,
+   "id": "tryout1-71"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 23,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "hari = [\"Senin\", \"Selasa\", \"Rabu\"]\nhari.remove(\"Rabu\")\nprint(len(hari))",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "Error"
+   ],
+   "ans": 1,
+   "exp": "Awalnya ada tiga hari. Setelah Rabu dibuang tinggal dua, dan len menghitung banyaknya isi, jadi yang tercetak 2.",
+   "run": true,
+   "id": "tryout1-72"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 24,
+   "q": "Strategi greedy dalam memberi kembalian berarti ....",
+   "code": null,
+   "opts": [
+    "Mencoba semua kemungkinan",
+    "Memilih pecahan secara acak",
+    "Selalu memilih pecahan terkecil",
+    "Memilih pecahan terbesar yang masih muat pada setiap langkah"
+   ],
+   "ans": 3,
+   "exp": "Greedy berarti selalu mengambil yang terbaik saat itu juga, yaitu pecahan terbesar yang masih muat. Caranya tidak acak, dan juga tidak mencoba semua kemungkinan satu per satu.",
+   "run": false,
+   "id": "tryout1-73"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 25,
+   "q": "Rani menemukan programnya salah hitung, lalu mencari penyebabnya dan memperbaikinya. Kegiatan Rani disebut ....",
+   "code": null,
+   "opts": [
+    "printing",
+    "sorting",
+    "debugging",
+    "looping"
+   ],
+   "ans": 2,
+   "exp": "Rani mencari penyebab kesalahan lalu membetulkannya, dan itulah debugging. Sorting artinya mengurutkan, looping artinya mengulang.",
+   "run": false,
+   "id": "tryout1-74"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 26,
+   "q": "Jumlah pemanggilan fungsi maksimum([3, 8, 5, 1]) dari awal sampai selesai (termasuk yang pertama) adalah ....",
+   "code": "def maksimum(data):\n    if len(data) == 1:\n        return data[0]\n    else:\n        tengah = len(data) // 2\n        kiri = maksimum(data[:tengah])\n        kanan = maksimum(data[tengah:])\n        return kiri if kiri > kanan else kanan",
+   "opts": [
+    "5",
+    "4",
+    "7",
+    "6"
+   ],
+   "ans": 2,
+   "exp": "[3, 8, 5, 1] dibelah jadi [3, 8] dan [5, 1], lalu masing-masing dibelah lagi jadi satu angka. Ada 1 + 2 + 4 = 7 pemanggilan, sama dengan rumus 2n − 1.",
+   "run": false,
+   "id": "tryout1-75"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 27,
+   "q": "Kembalian Rp120.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Jumlah lembar paling sedikit dengan greedy ....",
+   "code": null,
+   "opts": [
+    "6 lembar",
+    "3 lembar",
+    "4 lembar",
+    "2 lembar"
+   ],
+   "ans": 3,
+   "exp": "Dari 120 ribu, ambil 100 sisa 20. Pecahan 50 tidak muat, jadi langsung ambil 20. Cukup 2 lembar. Jawaban 6 lembar didapat kalau semuanya dibayar pakai 20 ribuan.",
+   "run": false,
+   "id": "tryout1-76"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 28,
+   "q": "Program ingin menghitung rata-rata dua nilai (80 dan 90), tetapi hasilnya 125.0. Penyebab dan jenis bugnya ....",
+   "code": "a = 80\nb = 90\nrata = a + b / 2\nprint(rata)",
+   "opts": [
+    "Tidak ada bug",
+    "Runtime error karena pembagian",
+    "Syntax error karena tanda /",
+    "Logical error: / dikerjakan sebelum +; seharusnya (a + b) / 2"
+   ],
+   "ans": 3,
+   "exp": "Pembagian dikerjakan lebih dulu, jadi 90 / 2 = 45, lalu ditambah 80 menjadi 125. Programnya tidak error, tetapi hasilnya salah, jadi ini logical error. Seharusnya (a + b) / 2.",
+   "run": false,
+   "id": "tryout1-77"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 29,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "def luas(p, l):\n    return p * l\nprint(luas(4, 5))",
+   "opts": [
+    "20",
+    "9",
+    "Error",
+    "45"
+   ],
+   "ans": 0,
+   "exp": "Waktu dipanggil, p berisi 4 dan l berisi 5, jadi hasilnya 4 × 5 = 20. Jawaban 9 didapat kalau tandanya dikira tambah.",
+   "run": true,
+   "id": "tryout1-78"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 30,
+   "q": "Rina belanja Rp35.000 dan membayar Rp100.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Kasir memakai greedy. Jumlah lembar kembalian ....",
+   "code": null,
+   "opts": [
+    "5 lembar",
+    "3 lembar",
+    "2 lembar",
+    "4 lembar"
+   ],
+   "ans": 1,
+   "exp": "Hitung kembaliannya dulu, 100.000 − 35.000 = 65.000. Ambil 50 sisa 15, ambil 10 sisa 5, lalu ambil 5. Semuanya 3 lembar.",
+   "run": false,
+   "id": "tryout1-79"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 31,
+   "q": "Foto KTP Budi tersebar di media sosial. Akibat yang paling mungkin ....",
+   "code": null,
+   "opts": [
+    "Foto akan terhapus sendiri",
+    "Data Budi dipakai orang lain membuat akun palsu atau pinjol atas nama Budi",
+    "Akun Budi otomatis lebih aman",
+    "Tidak ada akibat apa pun"
+   ],
+   "ans": 1,
+   "exp": "Foto KTP memuat NIK, nama, dan alamat, dan itu sudah cukup untuk mendaftar pinjol atau membuat akun palsu atas nama Budi. Foto yang sudah tersebar tidak akan hilang sendiri.",
+   "run": false,
+   "id": "tryout1-80"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 32,
+   "q": "SMS: \"Paket Anda tertahan. Klik bit.ly/paket-cek dan isi nomor kartu ATM.\" Ancaman ini termasuk ....",
+   "code": null,
+   "opts": [
+    "Spyware",
+    "Ransomware",
+    "Deepfake",
+    "Phishing"
+   ],
+   "ans": 3,
+   "exp": "SMS dengan tautan yang meminta nomor kartu ATM adalah phishing. Ransomware mengunci file, sedangkan spyware memata-matai dari dalam perangkat.",
+   "run": false,
+   "id": "tryout1-81"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 33,
+   "q": "(1) Nama lengkap (2) Rekam medis (3) Agama (4) Foto wajah untuk face unlock. Data pribadi SPESIFIK ....",
+   "code": null,
+   "opts": [
+    "(1) dan (3)",
+    "(2) dan (4)",
+    "(1) dan (2)",
+    "(3) dan (4)"
+   ],
+   "ans": 1,
+   "exp": "Rekam medis termasuk data kesehatan, dan foto wajah untuk face unlock termasuk biometrik, jadi keduanya data spesifik. Nama dan agama termasuk data umum.",
+   "run": false,
+   "id": "tryout1-82"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 34,
+   "q": "Server aplikasi chat dengan enkripsi end-to-end diretas. Pesan pengguna ....",
+   "code": null,
+   "opts": [
+    "Otomatis terhapus",
+    "Dikirim ulang ke semua orang",
+    "Tetap tidak bisa dibaca peretas karena kuncinya hanya ada di perangkat pengirim dan penerima",
+    "Langsung terbaca peretas"
+   ],
+   "ans": 2,
+   "exp": "Server hanya menyimpan kode acak, sedangkan kuncinya ada di HP pengirim dan penerima. Walaupun servernya dibobol, peretas tetap tidak bisa membaca pesannya.",
+   "run": false,
+   "id": "tryout1-83"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 35,
+   "q": "Ikon gembok dan alamat https:// pada situs menandakan ....",
+   "code": null,
+   "opts": [
+    "Internet lebih cepat",
+    "Situs milik pemerintah",
+    "Situs pasti bebas hoaks",
+    "Data yang dikirim antara browser dan situs dienkripsi"
+   ],
+   "ans": 3,
+   "exp": "Gembok dan https menandakan data yang dikirim antara browser dan situs dienkripsi. Itu tidak menjamin isi situsnya benar, dan juga tidak berarti situsnya milik pemerintah.",
+   "run": false,
+   "id": "tryout1-84"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 36,
+   "q": "Kata BUKU dienkripsi sandi Caesar geser 3 ke kanan. Hasilnya ....",
+   "code": null,
+   "opts": [
+    "YRHR",
+    "EXNX",
+    "EXNU",
+    "DWMW"
+   ],
+   "ans": 1,
+   "exp": "Geser setiap huruf tiga ke kanan. B jadi E, U jadi X, K jadi N, dan U jadi X, sehingga hasilnya EXNX. EXNU keliru karena huruf terakhirnya belum digeser.",
+   "run": false,
+   "id": "tryout1-85"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 37,
+   "q": "Seseorang menelepon: \"Saya teknisi IT sekolah, tolong sebutkan password akun belajarmu untuk perbaikan.\" Ini contoh ....",
+   "code": null,
+   "opts": [
+    "Malware",
+    "Social engineering",
+    "Enkripsi",
+    "Ransomware"
+   ],
+   "ans": 1,
+   "exp": "Penelepon mengaku teknisi supaya kamu mau menyebutkan password. Itu social engineering, karena yang dimanfaatkan adalah rasa percayamu. Di sini tidak ada program jahat, jadi bukan malware.",
+   "run": false,
+   "id": "tryout1-86"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 38,
+   "q": "Contoh penerapan verifikasi dua langkah adalah ....",
+   "code": null,
+   "opts": [
+    "Setelah password, harus memasukkan kode OTP yang dikirim ke HP",
+    "Membuat dua akun",
+    "Login di dua perangkat",
+    "Password ditulis dua kali"
+   ],
+   "ans": 0,
+   "exp": "2FA meminta dua bukti yang berbeda, yaitu password yang kamu ingat dan kode OTP yang dikirim ke HP-mu. Menulis password dua kali tetap terhitung satu bukti.",
+   "run": false,
+   "id": "tryout1-87"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 39,
+   "q": "Urutan langkah yang benar dalam kerangka keamanan siber dari NCSA adalah ....",
+   "code": null,
+   "opts": [
+    "Stop, Connect, Think",
+    "Stop, Think, Connect",
+    "Connect, Think, Stop",
+    "Think, Stop, Connect"
+   ],
+   "ans": 1,
+   "exp": "Urutan dari NCSA adalah Stop, Think, lalu Connect. Berhenti dulu, pikirkan, baru setelah itu terhubung.",
+   "run": false,
+   "id": "tryout1-88"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 40,
+   "q": "Ciri video deepfake berikut yang tepat adalah ....",
+   "code": null,
+   "opts": [
+    "Ukuran video kecil",
+    "Mata jarang berkedip dan kepala terlalu diam",
+    "Video diunggah akun resmi",
+    "Video berdurasi panjang"
+   ],
+   "ans": 1,
+   "exp": "Video deepfake sering memperlihatkan kepala yang terlalu diam dan mata yang jarang berkedip. Akun pengunggah, ukuran file, dan durasi video tidak menunjukkan apa-apa.",
+   "run": false,
+   "id": "tryout1-89"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 41,
+   "q": "Pesan WA: \"Selamat! Nomor Anda memenangkan HP. Transfer biaya admin Rp100.000 untuk klaim.\" Kamu tidak pernah ikut undian. Tindakan paling tepat ....",
+   "code": null,
+   "opts": [
+    "Tanya alamat pengirim lalu datangi",
+    "Bagikan ke teman agar ikut menang",
+    "Abaikan, jangan transfer, blokir dan laporkan",
+    "Transfer agar hadiah cepat dikirim"
+   ],
+   "ans": 2,
+   "exp": "Kamu tidak pernah ikut undiannya, tetapi diminta mentransfer biaya admin. Itu penipuan. Jangan transfer apa pun, lalu blokir dan laporkan nomornya.",
+   "run": false,
+   "id": "tryout1-90"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 42,
+   "q": "Foto profil seseorang tampak sangat nyata, tetapi bingkai kacamatanya bengkok di satu sisi dan menyatu dengan rambut. Kesimpulan paling tepat ....",
+   "code": null,
+   "opts": [
+    "Foto lama",
+    "Foto hasil scan",
+    "Kemungkinan gambar buatan AI karena aksesori tidak wajar",
+    "Foto diambil dengan kamera mahal"
+   ],
+   "ans": 2,
+   "exp": "Kacamata yang bengkok sebelah atau menyatu dengan rambut adalah ciri khas gambar buatan AI. Kamera semahal apa pun tidak membuat kacamata jadi bengkok.",
+   "run": false,
+   "id": "tryout1-91"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 43,
+   "q": "(1) Ransomware (2) Spear phishing buatan AI (3) Virus dari flashdisk (4) Suara tiruan anggota keluarga. Ancaman yang diperkuat AI ....",
+   "code": null,
+   "opts": [
+    "(3) dan (4)",
+    "(2) dan (4)",
+    "(1) dan (3)",
+    "(1) dan (2)"
+   ],
+   "ans": 1,
+   "exp": "Spear phishing buatan AI dan suara tiruan anggota keluarga dibuat dengan AI. Ransomware dan virus dari flashdisk adalah malware biasa.",
+   "run": false,
+   "id": "tryout1-92"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 44,
+   "q": "Yang BUKAN cara aman berselancar di internet ....",
+   "code": null,
+   "opts": [
+    "Memperbarui aplikasi secara berkala",
+    "Memakai kata sandi kuat",
+    "Memeriksa izin aplikasi",
+    "Login e-banking memakai WiFi publik kafe tanpa pengaman"
+   ],
+   "ans": 3,
+   "exp": "Perhatikan kata BUKAN di soal. WiFi publik tanpa pengaman bisa disadap, jadi jangan dipakai untuk masuk ke e-banking. Tiga pilihan lainnya kebiasaan yang aman.",
+   "run": false,
+   "id": "tryout1-93"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 45,
+   "q": "Aplikasi belajar memberi tahu pengguna dan meminta izin, tetapi pengguna TIDAK bisa melihat atau memperbaiki data yang disimpan tentang dirinya. Prinsip FIPPs yang dilanggar ....",
+   "code": null,
+   "opts": [
+    "Choice",
+    "Access",
+    "Enforcement",
+    "Notice"
+   ],
+   "ans": 1,
+   "exp": "Pengguna sudah diberi tahu, jadi Notice terpenuhi, dan sudah dimintai izin, jadi Choice juga terpenuhi. Yang kurang adalah kesempatan melihat dan membetulkan data, yaitu Access.",
+   "run": false,
+   "id": "tryout1-94"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 1,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "suhu = 38\nprint(36 <= suhu <= 37)",
+   "opts": [
+    "False",
+    "Error",
+    "True",
+    "38"
+   ],
+   "ans": 0,
+   "exp": "Pisahkan jadi dua bagian. 36 <= 38 benar, tetapi 38 <= 37 salah. Kalau salah satunya salah, hasilnya False.",
+   "run": true,
+   "id": "tryout2-95"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 2,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "tinggi = 150\nusia = 10\nif tinggi >= 140:\n    if usia >= 12:\n        print(\"Boleh naik\")\n    else:\n        print(\"Harus didampingi\")\nelse:\n    print(\"Tidak boleh\")",
+   "opts": [
+    "Error",
+    "Tidak boleh",
+    "Boleh naik",
+    "Harus didampingi"
+   ],
+   "ans": 3,
+   "exp": "Tinggi 150 sudah lolos syarat >= 140, jadi program masuk ke if luar. Usia 10 belum sampai 12, sehingga yang tercetak Harus didampingi.",
+   "run": true,
+   "id": "tryout2-96"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 3,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "angka = [3, 1]\nangka.append(2)\nprint(len(angka))",
+   "opts": [
+    "[3, 1, 2]",
+    "Error",
+    "3",
+    "2"
+   ],
+   "ans": 2,
+   "exp": "Setelah append, isinya menjadi [3, 1, 2]. Yang dicetak adalah len-nya, yaitu banyaknya isi, jadi 3, bukan isi list itu sendiri.",
+   "run": true,
+   "id": "tryout2-97"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 4,
+   "q": "Kode ongkir: paket 7 kg dikenai Rp10.000, padahal seharusnya Rp25.000. Perbaikan yang tepat ....",
+   "code": "if berat > 1:\n    ongkir = 10000\nelif berat > 5:\n    ongkir = 25000\nelse:\n    ongkir = 5000",
+   "opts": [
+    "Menghapus baris else",
+    "Mengganti else menjadi elif",
+    "Menukar urutan: cek berat > 5 lebih dulu, baru berat > 1",
+    "Mengganti > menjadi <"
+   ],
+   "ans": 2,
+   "exp": "Berat 7 kg sudah lebih dari 1, jadi syarat pertama langsung True dan syarat > 5 tidak pernah dicek. Syarat yang lebih ketat, > 5, harus ditaruh di atas.",
+   "run": false,
+   "id": "tryout2-98"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 5,
+   "q": "Pada kode nilai.sort(), bagian sort() disebut ....",
+   "code": null,
+   "opts": [
+    "operator",
+    "metode list",
+    "fungsi bawaan",
+    "variabel"
+   ],
+   "ans": 1,
+   "exp": "sort dipanggil dengan titik setelah nama list-nya, nilai.sort(), jadi itu metode list. Fungsi bawaan ditulis sendiri, misalnya len(nilai).",
+   "run": false,
+   "id": "tryout2-99"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 6,
+   "q": "Pesan \"Sejuk\" muncul jika ....",
+   "code": "if suhu < 20:\n    print(\"Dingin\")\nelif suhu < 30:\n    print(\"Sejuk\")\nelse:\n    print(\"Panas\")",
+   "opts": [
+    "suhu < 20",
+    "20 <= suhu < 30",
+    "suhu >= 30",
+    "suhu < 30"
+   ],
+   "ans": 1,
+   "exp": "Supaya keluar Sejuk, suhunya harus gagal di syarat < 20, artinya minimal 20, lalu lolos di < 30. Jadi suhunya 20 sampai di bawah 30.",
+   "run": false,
+   "id": "tryout2-100"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 7,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "angka = [5, 2, 9, 1]\nangka.sort()\nprint(angka[0])",
+   "opts": [
+    "1",
+    "2",
+    "5",
+    "9"
+   ],
+   "ans": 0,
+   "exp": "Setelah diurutkan isinya [1, 2, 5, 9], dan angka[0] adalah isi yang paling depan, yaitu 1. Angka 5 adalah isi paling depan sebelum diurutkan.",
+   "run": true,
+   "id": "tryout2-101"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 8,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "jam = 15\nif jam < 12:\n    print(\"Pagi\")\nelse:\n    if jam < 18:\n        print(\"Sore\")\n    else:\n        print(\"Malam\")",
+   "opts": [
+    "Malam",
+    "Sore",
+    "Error",
+    "Pagi"
+   ],
+   "ans": 1,
+   "exp": "Jam 15 tidak kurang dari 12, jadi program masuk ke else. Di dalamnya 15 kurang dari 18, sehingga yang tercetak Sore.",
+   "run": true,
+   "id": "tryout2-102"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 9,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "x = [10, 20, 30, 40]\nx.remove(30)\nprint(x)",
+   "opts": [
+    "[10, 30, 40]",
+    "[10, 20, 30]",
+    "[10, 20, 40]",
+    "[20, 30, 40]"
+   ],
+   "ans": 2,
+   "exp": "remove(30) mencari angka 30 lalu membuangnya, jadi hasilnya [10, 20, 40]. Angka 30 itu nilai, bukan posisi, dan yang dibuang juga bukan isi paling belakang.",
+   "run": true,
+   "id": "tryout2-103"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 10,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "absen = [\"Ani\", \"Budi\", \"Ani\"]\nabsen.remove(\"Ani\")\nprint(absen)",
+   "opts": [
+    "['Budi']",
+    "['Ani', 'Budi', 'Ani']",
+    "['Budi', 'Ani']",
+    "['Ani', 'Budi']"
+   ],
+   "ans": 2,
+   "exp": "Ada dua nama Ani, dan remove hanya membuang yang pertama. Hasilnya ['Budi', 'Ani'], bukan ['Budi'].",
+   "run": true,
+   "id": "tryout2-104"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 11,
+   "q": "Kesalahan pada kode tersebut adalah ....",
+   "code": "nilai = 80\nif nilai > 70\n    print(\"Lulus\")",
+   "opts": [
+    "Logical error karena > seharusnya <",
+    "Runtime error karena nilai belum diisi",
+    "Syntax error karena tidak ada titik dua setelah kondisi if",
+    "Tidak ada kesalahan"
+   ],
+   "ans": 2,
+   "exp": "Baris if harus diakhiri titik dua. Tanpa titik dua, Python tidak bisa membaca kodenya dan langsung memberi syntax error sebelum program jalan.",
+   "run": false,
+   "id": "tryout2-105"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 12,
+   "q": "Kembalian Rp95.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Dengan greedy, jumlah lembar paling sedikit ....",
+   "code": null,
+   "opts": [
+    "5 lembar",
+    "6 lembar",
+    "4 lembar",
+    "3 lembar"
+   ],
+   "ans": 2,
+   "exp": "Pecahan 100 tidak muat untuk 95 ribu. Ambil 50 sisa 45, lalu 20 dua kali sampai sisa 5. Pecahan 10 tidak muat, jadi ambil 5. Totalnya 4 lembar.",
+   "run": false,
+   "id": "tryout2-106"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 13,
+   "q": "Jika pengguna mengetik 14, jenis bug pada kode tersebut ....",
+   "code": "umur = input(\"Umur: \")\nprint(umur + 1)",
+   "opts": [
+    "tidak ada bug",
+    "syntax error",
+    "runtime error",
+    "logical error"
+   ],
+   "ans": 2,
+   "exp": "input selalu menghasilkan teks, jadi umur berisi \"14\" dalam bentuk tulisan. Teks tidak bisa ditambah angka, sehingga program berhenti dengan TypeError waktu dijalankan. Itu runtime error.",
+   "run": false,
+   "id": "tryout2-107"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 14,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "def cek(t):\n    if t >= 150:\n        return \"ya\"\n    else:\n        return \"tidak\"\ntinggi = [160, 145, 150]\njumlah = 0\nfor t in tinggi:\n    if cek(t) == \"ya\":\n        jumlah = jumlah + 1\nprint(jumlah)",
+   "opts": [
+    "0",
+    "3",
+    "1",
+    "2"
+   ],
+   "ans": 3,
+   "exp": "160 menghasilkan ya, jadi jumlah menjadi 1. 145 menghasilkan tidak. 150 menghasilkan ya karena syaratnya >= 150, jadi jumlah menjadi 2.",
+   "run": true,
+   "id": "tryout2-108"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 15,
+   "q": "Bug dalam pemrograman adalah ....",
+   "code": null,
+   "opts": [
+    "Jenis variabel",
+    "Perangkat keras komputer",
+    "Proses memperbaiki program",
+    "Kesalahan dalam program yang membuat hasil tidak sesuai harapan"
+   ],
+   "ans": 3,
+   "exp": "Bug adalah kesalahan di program yang membuat hasilnya tidak sesuai harapan. Kegiatan memperbaikinya punya nama sendiri, yaitu debugging.",
+   "run": false,
+   "id": "tryout2-109"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 16,
+   "q": "Jumlah angka yang dicetak adalah ....",
+   "code": "kelas = [[1, 2], [3, 4, 5]]\nfor baris in kelas:\n    for x in baris:\n        print(x)",
+   "opts": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "ans": 2,
+   "exp": "Baris pertama berisi 2 angka dan baris kedua berisi 3 angka, jadi totalnya 5. Di sini jangan dikali, karena panjang kedua baris berbeda.",
+   "run": false,
+   "id": "tryout2-110"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 17,
+   "q": "Kembalian Rp70.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Jumlah lembar paling sedikit ....",
+   "code": null,
+   "opts": [
+    "4 lembar",
+    "3 lembar",
+    "7 lembar",
+    "2 lembar"
+   ],
+   "ans": 3,
+   "exp": "Dari 70 ribu, ambil 50 sisa 20, lalu ambil 20. Cukup 2 lembar. Jawaban 7 lembar didapat kalau semuanya dibayar pakai 10 ribuan.",
+   "run": false,
+   "id": "tryout2-111"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 18,
+   "q": "Program kembalian memakai pecahan = [20000, 100000, 50000, 10000, 5000] (tidak urut) dan memproses sesuai urutan list. Untuk kembalian Rp170.000, jumlah lembarnya ....",
+   "code": null,
+   "opts": [
+    "5 lembar",
+    "3 lembar",
+    "17 lembar",
+    "9 lembar"
+   ],
+   "ans": 3,
+   "exp": "Program mengikuti urutan list, jadi pecahan 20.000 diproses duluan. 20.000 × 8 = 160.000, sisanya 10.000 dibayar satu lembar 10.000. Totalnya 9 lembar. Kalau list-nya urut dari besar, cukup 3 lembar.",
+   "run": false,
+   "id": "tryout2-112"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 19,
+   "q": "Urutan langkah debugging yang tepat: (1) memperbaiki kode (2) membaca pesan error (3) menjalankan ulang untuk menguji (4) menemukan baris penyebab.",
+   "code": null,
+   "opts": [
+    "2-1-4-3",
+    "2-4-1-3",
+    "4-2-3-1",
+    "1-2-3-4"
+   ],
+   "ans": 1,
+   "exp": "Mulai dengan membaca pesan error, lalu cari baris yang salah. Setelah itu perbaiki kodenya, dan terakhir jalankan lagi untuk menguji.",
+   "run": false,
+   "id": "tryout2-113"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 20,
+   "q": "Fungsi maksimum dipanggil dengan [4, 9, 1, 7, 3]. Bagian KIRI pada pemanggilan pertama ....",
+   "code": "def maksimum(data):\n    if len(data) == 1:\n        return data[0]\n    else:\n        tengah = len(data) // 2\n        kiri = maksimum(data[:tengah])\n        kanan = maksimum(data[tengah:])\n        return kiri if kiri > kanan else kanan",
+   "opts": [
+    "[4, 9]",
+    "[4, 9, 1]",
+    "[4]",
+    "[1, 7, 3]"
+   ],
+   "ans": 0,
+   "exp": "List-nya berisi 5 angka, dan 5 // 2 = 2 karena // membulatkan ke bawah. Bagian kiri adalah data[:2], yaitu [4, 9].",
+   "run": false,
+   "id": "tryout2-114"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 21,
+   "q": "Baris yang TIDAK dijalankan oleh Python adalah ....",
+   "code": "a = 5\n# a = a * 100\nprint(a)",
+   "opts": [
+    "baris 2",
+    "semua dijalankan",
+    "baris 1",
+    "baris 3"
+   ],
+   "ans": 0,
+   "exp": "Baris 2 diawali #, jadi dianggap komentar dan dilewati. Karena itu a tetap 5, dan print(a) mencetak 5.",
+   "run": false,
+   "id": "tryout2-115"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 22,
+   "q": "Pelanggan berbelanja Rp600.000. Total bayarnya ....",
+   "code": "if belanja > 500000:\n    diskon = 0.20 * belanja\nelif belanja > 300000:\n    diskon = 0.15 * belanja\nelif belanja > 100000:\n    diskon = 0.10 * belanja\nelse:\n    diskon = 0\ntotal_bayar = belanja - diskon",
+   "opts": [
+    "Rp120.000",
+    "Rp540.000",
+    "Rp480.000",
+    "Rp510.000"
+   ],
+   "ans": 2,
+   "exp": "Belanja 600.000 lebih dari 500.000, jadi syarat pertama langsung True dan diskonnya 20%, yaitu 120.000. Yang dibayar 480.000. Rp120.000 itu diskonnya, bukan total bayarnya.",
+   "run": false,
+   "id": "tryout2-116"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 23,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "menu = [\"nasi\", \"mie\", \"soto\"]\nmenu.remove(\"mie\")\nmenu.append(\"bakso\")\nprint(menu)",
+   "opts": [
+    "['bakso', 'nasi', 'soto']",
+    "['nasi', 'mie', 'bakso']",
+    "['nasi', 'soto', 'bakso']",
+    "['nasi', 'soto']"
+   ],
+   "ans": 2,
+   "exp": "Kerjakan sesuai urutan barisnya. Setelah mie dibuang isinya ['nasi', 'soto'], lalu bakso ditambahkan di belakang.",
+   "run": true,
+   "id": "tryout2-117"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 24,
+   "q": "Untuk sisa kembalian Rp30.000, mengapa pecahan Rp50.000 dilewati?",
+   "code": null,
+   "opts": [
+    "Karena nilainya lebih besar dari sisa kembalian",
+    "Karena Rp50.000 jarang ada",
+    "Karena greedy selalu memilih pecahan terkecil",
+    "Karena programnya error"
+   ],
+   "ans": 0,
+   "exp": "Sisa kembaliannya 30.000, lebih kecil dari 50.000, jadi lembar 50.000 tidak muat. Greedy hanya memakai pecahan yang tidak melebihi sisa.",
+   "run": false,
+   "id": "tryout2-118"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 25,
+   "q": "Pernyataan yang tepat tentang debugging adalah ....",
+   "code": null,
+   "opts": [
+    "Menjalankan program berulang-ulang tanpa perubahan",
+    "Menghapus semua komentar",
+    "Proses menemukan dan memperbaiki bug",
+    "Menulis kode dari nol"
+   ],
+   "ans": 2,
+   "exp": "Debugging artinya menemukan bug lalu membetulkannya. Menjalankan program berulang-ulang tanpa mengubah apa pun tidak memperbaiki apa-apa.",
+   "run": false,
+   "id": "tryout2-119"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 26,
+   "q": "Output dari print(maksimum([4, 11, 6, 9, 2])) adalah ....",
+   "code": "def maksimum(data):\n    if len(data) == 1:\n        return data[0]\n    else:\n        tengah = len(data) // 2\n        kiri = maksimum(data[:tengah])\n        kanan = maksimum(data[tengah:])\n        return kiri if kiri > kanan else kanan\nprint(maksimum([4, 11, 6, 9, 2]))",
+   "opts": [
+    "11",
+    "9",
+    "4",
+    "2"
+   ],
+   "ans": 0,
+   "exp": "Fungsi ini terus membelah list sampai tinggal satu angka, lalu membandingkan hasilnya. Ujung-ujungnya yang dikembalikan adalah angka terbesar, yaitu 11.",
+   "run": true,
+   "id": "tryout2-120"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 27,
+   "q": "Kembalian Rp235.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Jumlah lembar paling sedikit ....",
+   "code": null,
+   "opts": [
+    "5 lembar",
+    "6 lembar",
+    "4 lembar",
+    "7 lembar"
+   ],
+   "ans": 0,
+   "exp": "Dari 235 ribu, ambil 100 dua kali sampai sisa 35. Pecahan 50 tidak muat, jadi ambil 20 sisa 15, ambil 10 sisa 5, lalu ambil 5. Semuanya 5 lembar.",
+   "run": false,
+   "id": "tryout2-121"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 28,
+   "q": "Program ingin menghitung keliling persegi panjang 2 × (p + l) dengan p = 5 dan l = 3. Output yang muncul adalah ....",
+   "code": "p = 5\nl = 3\nkeliling = 2 * p + l\nprint(keliling)",
+   "opts": [
+    "13",
+    "Error",
+    "11",
+    "16"
+   ],
+   "ans": 0,
+   "exp": "Perkalian dikerjakan dulu, 2 * 5 = 10, lalu ditambah 3 menjadi 13. Seharusnya 2 * (p + l) yang hasilnya 16. Ini logical error karena programnya tetap jalan.",
+   "run": true,
+   "id": "tryout2-122"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 29,
+   "q": "Output dari kode tersebut adalah ....",
+   "code": "def sapa(nama):\n    return \"Halo, \" + nama\nprint(sapa(\"Dewi\"))",
+   "opts": [
+    "Dewi",
+    "Halo, nama",
+    "Halo, Dewi",
+    "Error"
+   ],
+   "ans": 2,
+   "exp": "Parameter nama berisi \"Dewi\", jadi hasilnya \"Halo, \" disambung dengan \"Dewi\". Kalau kamu menjawab Halo, nama, kamu mengira nama di situ tulisan biasa, padahal itu variabel.",
+   "run": true,
+   "id": "tryout2-123"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 30,
+   "q": "Dodi belanja Rp145.000 dan membayar Rp200.000. Pecahan yang tersedia: Rp100.000, Rp50.000, Rp20.000, Rp10.000, Rp5.000. Kasir memakai greedy. Jumlah lembar kembalian ....",
+   "code": null,
+   "opts": [
+    "3 lembar",
+    "4 lembar",
+    "5 lembar",
+    "2 lembar"
+   ],
+   "ans": 3,
+   "exp": "Hitung kembaliannya dulu, 200.000 − 145.000 = 55.000. Ambil 50 sisa 5, lalu ambil 5. Cukup 2 lembar.",
+   "run": false,
+   "id": "tryout2-124"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 31,
+   "q": "Pernyataan yang TIDAK tepat tentang data pribadi ....",
+   "code": null,
+   "opts": [
+    "Data pribadi adalah aset berharga",
+    "Data bocor bisa dipakai menyebar hoaks atas nama kita",
+    "Data pribadi bisa dipakai untuk membobol akun",
+    "Data pribadi tidak berharga bagi penjahat siber jika hanya berisi nama dan tanggal lahir"
+   ],
+   "ans": 3,
+   "exp": "Nama dan tanggal lahir sering dipakai untuk menebak password atau menyamar jadi orang lain. Jadi pernyataan bahwa data itu tidak berharga bagi penjahat adalah yang salah.",
+   "run": false,
+   "id": "tryout2-125"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 32,
+   "q": "Ciri utama serangan phishing adalah ....",
+   "code": null,
+   "opts": [
+    "Membuat video palsu",
+    "Merusak perangkat keras",
+    "Memancing korban lewat pesan/tautan palsu agar menyerahkan data",
+    "Mengunci file lalu meminta tebusan"
+   ],
+   "ans": 2,
+   "exp": "Phishing memancing korban lewat pesan atau tautan palsu supaya mau menyerahkan data. Mengunci file lalu meminta tebusan adalah ransomware, sedangkan video palsu adalah deepfake.",
+   "run": false,
+   "id": "tryout2-126"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 33,
+   "q": "Yang termasuk data pribadi UMUM adalah ....",
+   "code": null,
+   "opts": [
+    "Sidik jari",
+    "Nama lengkap dan jenis kelamin",
+    "Rekam medis",
+    "Data keuangan pribadi"
+   ],
+   "ans": 1,
+   "exp": "Nama lengkap dan jenis kelamin termasuk data umum. Sidik jari, rekam medis, dan keuangan pribadi termasuk data spesifik.",
+   "run": false,
+   "id": "tryout2-127"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 34,
+   "q": "Pada enkripsi end-to-end, kunci untuk membuka pesan dimiliki oleh ....",
+   "code": null,
+   "opts": [
+    "Operator seluler",
+    "Pengirim dan penerima",
+    "Penyedia aplikasi",
+    "Pemerintah"
+   ],
+   "ans": 1,
+   "exp": "Pada end-to-end, kunci hanya ada di perangkat pengirim dan penerima. Penyedia aplikasi, operator seluler, maupun pemerintah tidak memegangnya.",
+   "run": false,
+   "id": "tryout2-128"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 35,
+   "q": "Data yang sudah dienkripsi akan berbentuk ....",
+   "code": null,
+   "opts": [
+    "File kosong",
+    "Gambar",
+    "Kode acak yang tidak bisa dibaca tanpa kunci",
+    "Teks yang mudah dibaca semua orang"
+   ],
+   "ans": 2,
+   "exp": "Enkripsi mengubah data menjadi kode acak. Tanpa kunci, kode itu tidak bisa dibaca.",
+   "run": false,
+   "id": "tryout2-129"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 36,
+   "q": "Pesan rahasia VHNRODK dibuat dengan sandi Caesar geser 3 ke kanan. Pesan aslinya ....",
+   "code": null,
+   "opts": [
+    "SEKOLAH",
+    "SELASA",
+    "YKQURGN",
+    "SEPATU"
+   ],
+   "ans": 0,
+   "exp": "Untuk mendekripsi, geser setiap huruf tiga ke kiri. V jadi S, H jadi E, N jadi K, R jadi O, O jadi L, D jadi A, dan K jadi H, sehingga terbaca SEKOLAH. YKQURGN keliru karena hurufnya malah digeser ke kanan lagi.",
+   "run": false,
+   "id": "tryout2-130"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 37,
+   "q": "Pernyataan yang TIDAK tepat tentang social engineering ....",
+   "code": null,
+   "opts": [
+    "Social engineering selalu memerlukan kemampuan meretas sistem komputer",
+    "Bisa lewat telepon atau tatap muka",
+    "Pelaku memanfaatkan rasa percaya atau takut korban",
+    "Pelaku bisa menyamar jadi guru atau teman"
+   ],
+   "ans": 0,
+   "exp": "Social engineering menipu manusianya dengan memanfaatkan rasa percaya atau takut, jadi tidak perlu meretas sistem komputer. Pernyataan bahwa social engineering selalu butuh kemampuan meretas adalah yang tidak tepat.",
+   "run": false,
+   "id": "tryout2-131"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 38,
+   "q": "Password akun Sinta dicuri, tetapi akunnya aktif 2FA. Yang terjadi ....",
+   "code": null,
+   "opts": [
+    "Akun otomatis terhapus",
+    "Penjahat langsung bisa masuk",
+    "Password berubah sendiri",
+    "Penjahat tetap butuh kode verifikasi kedua (mis. OTP di HP Sinta) sehingga sulit masuk"
+   ],
+   "ans": 3,
+   "exp": "Dengan 2FA, password saja tidak cukup. Penjahat masih butuh kode kedua yang dikirim ke HP Sinta. Akunnya tidak terhapus dan password-nya juga tidak berubah sendiri.",
+   "run": false,
+   "id": "tryout2-132"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 39,
+   "q": "Tahap \"Think\" pada Stop, Think, Connect berarti ....",
+   "code": null,
+   "opts": [
+    "Mematikan HP",
+    "Membagikan ke semua teman",
+    "Langsung klik tautan",
+    "Bertanya: siapa pengirimnya, apa tujuannya, apakah aman?"
+   ],
+   "ans": 3,
+   "exp": "Pada tahap Think, kamu bertanya dulu sebelum bertindak: siapa pengirimnya, apa tujuannya, dan apakah ini aman. Langsung mengklik tautan justru melewatkan tahap Stop dan Think.",
+   "run": false,
+   "id": "tryout2-133"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 40,
+   "q": "Yang BUKAN ciri video deepfake ....",
+   "code": null,
+   "opts": [
+    "Wajah terlalu terang dibanding latar",
+    "Intonasi suara alami dan gerak bibir sesuai ucapan",
+    "Bibir terlambat mengikuti suara",
+    "Suara datar seperti robot"
+   ],
+   "ans": 1,
+   "exp": "Perhatikan kata BUKAN di soal. Suara datar, wajah terlalu terang, dan bibir yang terlambat adalah ciri deepfake. Intonasi alami dengan bibir yang pas justru ciri video biasa.",
+   "run": false,
+   "id": "tryout2-134"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 41,
+   "q": "Alasan paling kuat untuk curiga pada pesan undian berhadiah adalah ....",
+   "code": null,
+   "opts": [
+    "Kamu tidak pernah ikut undian tersebut dan diminta data pribadi atau biaya",
+    "Hadiahnya kecil",
+    "Pesan dikirim siang hari",
+    "Pesan memakai emoji"
+   ],
+   "ans": 0,
+   "exp": "Tanda penipuan paling kuat adalah kamu tidak pernah ikut undiannya, tetapi diminta data atau uang. Emoji atau jam pengiriman pesan tidak menunjukkan apa-apa.",
+   "run": false,
+   "id": "tryout2-135"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 42,
+   "q": "Ciri gambar buatan AI pada bagian latar belakang adalah ....",
+   "code": null,
+   "opts": [
+    "Tulisan atau objek di latar acak, melengkung, atau tampak melayang",
+    "Ada orang lain di latar",
+    "Latar fokus dan jelas",
+    "Latar berwarna putih"
+   ],
+   "ans": 0,
+   "exp": "AI sering membuat latar yang janggal, seperti tulisan acak, garis melengkung, atau benda yang melayang. Latar yang fokus dan jelas justru wajar.",
+   "run": false,
+   "id": "tryout2-136"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 43,
+   "q": "\"Customer service\" di DM menjawab super cepat tetapi tidak bisa menjawab pertanyaan di luar skrip, lalu meminta kode OTP. Ini kemungkinan ....",
+   "code": null,
+   "opts": [
+    "Ransomware",
+    "Chatbot palsu berbasis AI",
+    "Antivirus",
+    "Enkripsi"
+   ],
+   "ans": 1,
+   "exp": "Membalas super cepat, tidak bisa menjawab di luar skrip, lalu meminta OTP adalah ciri chatbot palsu yang memakai AI.",
+   "run": false,
+   "id": "tryout2-137"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 44,
+   "q": "Aplikasi senter meminta akses kontak dan mikrofon. Tindakan paling aman ....",
+   "code": null,
+   "opts": [
+    "Tolak izin yang tidak masuk akal",
+    "Izinkan semuanya",
+    "Matikan HP",
+    "Bagikan aplikasinya ke teman"
+   ],
+   "ans": 0,
+   "exp": "Aplikasi senter tidak butuh akses kontak atau mikrofon. Izin yang tidak masuk akal seperti itu sebaiknya ditolak.",
+   "run": false,
+   "id": "tryout2-138"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 45,
+   "q": "Situs toko online menyimpan password pengguna tanpa enkripsi sehingga bocor saat diretas. Prinsip FIPPs yang paling dilanggar ....",
+   "code": null,
+   "opts": [
+    "Access",
+    "Integrity & Security",
+    "Notice",
+    "Choice"
+   ],
+   "ans": 1,
+   "exp": "Password disimpan tanpa enkripsi lalu bocor waktu diretas, artinya datanya tidak dijaga dengan aman. Prinsip yang dilanggar adalah Integrity & Security.",
+   "run": false,
+   "id": "tryout2-139"
+  }
+ ],
+ "essay": [
+  {
+   "set": "asli",
+   "kisi": 1,
+   "q": "Kode berikut dibuat untuk mengecek apakah peserta boleh ikut lomba.\na. Sebutkan tiga bug dan jenisnya.\nb. Tulis kode yang sudah diperbaiki.\nc. Jelaskan minimal 2 langkah debugging.",
+   "code": "umur = input(\"Masukkan umur: \")\nif umur >= 17\n    print(\"Boleh mengikuti lomba\")\nelse\n    print(\"Belum boleh mengikuti lomba\")",
+   "ans": "a. Baris if umur >= 17 tidak diberi titik dua, ini syntax error. Baris else juga tidak diberi titik dua, sama-sama syntax error. Lalu input() menghasilkan teks, sehingga tidak bisa dibandingkan dengan angka 17. Kesalahan ketiga ini runtime error (TypeError), dan baru kelihatan setelah dua kesalahan pertama dibetulkan.\nb. Ubah baris pertama menjadi umur = int(input(\"Masukkan umur: \")), lalu tambahkan titik dua di akhir baris if dan else.\nc. Baca pesan errornya untuk tahu jenis kesalahan dan barisnya. Betulkan titik dua lalu jalankan lagi. Kalau muncul TypeError, bungkus input dengan int(). Terakhir, coba dengan umur 16 dan 17 untuk memastikan hasilnya benar."
+  },
+  {
+   "set": "asli",
+   "kisi": 2,
+   "q": "Lengkapi tabel diskon dan total bayar untuk belanja Rp30.000, Rp120.000, Rp250.000, dan Rp500.000.",
+   "code": "if belanja > 400000:\n    diskon = 0.25 * belanja\nelif belanja > 200000:\n    diskon = 0.15 * belanja\nelif belanja > 50000:\n    diskon = 0.05 * belanja\nelse:\n    diskon = 0\ntotal_bayar = belanja - diskon",
+   "ans": "Rp30.000 tidak dapat diskon, jadi bayarnya Rp30.000.\nRp120.000 dapat 5%, yaitu Rp6.000, jadi bayarnya Rp114.000.\nRp250.000 dapat 15%, yaitu Rp37.500, jadi bayarnya Rp212.500.\nRp500.000 dapat 25%, yaitu Rp125.000, jadi bayarnya Rp375.000."
+  },
+  {
+   "set": "asli",
+   "kisi": 3,
+   "q": "Tulis program yang menerima nilai 3 peserta. Nilai 85 ke atas mendapat \"Sangat Mampu\", 70 sampai 84 mendapat \"Mampu\", dan di bawah 70 mendapat \"Perlu Latihan\". Tulis juga outputnya untuk input 88, 71, dan 64.",
+   "code": null,
+   "ans": "for i in range(3):\n    nilai = int(input(\"Nilai: \"))\n    if nilai >= 85:\n        print(\"Sangat Mampu\")\n    elif nilai >= 70:\n        print(\"Mampu\")\n    else:\n        print(\"Perlu Latihan\")\n\n# Output:\n# Sangat Mampu\n# Mampu\n# Perlu Latihan"
+  },
+  {
+   "set": "asli",
+   "kisi": 1,
+   "q": "Luas lapangan dihitung dengan kode berikut.\na. Tulis outputnya.\nb. Tentukan jenis bugnya dan jelaskan alasannya.\nc. Tulis kode perbaikannya.",
+   "code": "panjang = 40\nlebar = 20\nluas = panjang + lebar\nprint(\"Luas lapangan:\", luas)",
+   "ans": "a. Luas lapangan: 60\nb. Logical error. Programnya jalan tanpa pesan error, tetapi rumus luasnya memakai tanda tambah, padahal seharusnya kali.\nc. Ganti menjadi luas = panjang * lebar, sehingga hasilnya 800."
+  },
+  {
+   "set": "asli",
+   "kisi": 3,
+   "q": "Tulis program kasir greedy dengan pecahan Rp100.000, Rp50.000, Rp20.000, Rp10.000, dan Rp5.000 yang menampilkan pecahan dan jumlah lembarnya. Tulis outputnya untuk kembalian Rp130.000.",
+   "code": null,
+   "ans": "kembalian = int(input(\"Kembalian: \"))\npecahan = [100000, 50000, 20000, 10000, 5000]\nfor p in pecahan:\n    jumlah = kembalian // p\n    if jumlah > 0:\n        print(jumlah, \"lembar\", p)\n    kembalian = kembalian % p\n\n# Output:\n# 1 lembar 100000\n# 1 lembar 20000\n# 1 lembar 10000"
+  },
+  {
+   "set": "asli",
+   "kisi": 4,
+   "q": "Sebuah pesan atas nama sekolah meminta siswa mengisi formulir data pribadi lewat tautan. Jelaskan beda phishing dan social engineering, lalu beri satu contoh dari kasus ini.",
+   "code": null,
+   "ans": "Phishing adalah penipuan lewat pesan, email, atau tautan palsu untuk mencuri data. Social engineering lebih luas, yaitu menipu dengan memanfaatkan perasaan atau kepercayaan korban supaya ia mau menyerahkan informasi sendiri. Caranya bisa lewat telepon, chat, atau bertemu langsung. Phishing termasuk salah satu bentuk social engineering. Dalam kasus ini, tautan formulir palsunya adalah phishing, dan nama sekolah dipakai untuk memancing kepercayaan siswa, yang merupakan ciri social engineering."
+  },
+  {
+   "set": "asli",
+   "kisi": 5,
+   "q": "Sebutkan tiga ciri gambar wajah buatan AI dan cara memeriksanya.",
+   "code": null,
+   "ans": "Pilih tiga dari ciri berikut: telinga kiri dan kanan tidak sama, gigi atau mulut terlihat tidak alami, rambut menyatu dengan latar, latar kabur atau janggal, atau aksesori seperti kacamata dan anting tidak simetris. Untuk memeriksanya, perbesar bagian-bagian kecil gambar, bandingkan dengan foto asli dari sumber terpercaya, atau cari gambar yang mirip di internet (reverse image search)."
+  },
+  {
+   "set": "asli",
+   "kisi": 4,
+   "q": "Jelaskan dua alasan data pribadi harus dijaga. Kaitkan dengan data yang sering dibagikan remaja.",
+   "code": null,
+   "ans": "Pertama, data pribadi bisa dipakai untuk menipu atau mencuri identitas, misalnya mengajukan pinjol atas nama kita. Kedua, data itu bisa membuka jalan ke kejahatan lain seperti membobol akun atau menyebar hoaks memakai identitas kita. Remaja sering tanpa sadar membagikan nama sekolah, tanggal lahir, alamat rumah, atau foto kartu pelajar."
+  },
+  {
+   "set": "asli",
+   "kisi": 5,
+   "q": "Dinda menerima video temannya yang berkata kasar tentang guru, tetapi gerak bibirnya tidak pas dengan suara. Analisislah apakah video itu deepfake, dan bagaimana cara memastikannya.",
+   "code": null,
+   "ans": "Video itu kemungkinan deepfake, karena gerak bibirnya tidak pas dengan suara. Ciri lain yang bisa dicek adalah ekspresi yang kaku dan cahaya yang janggal. Dinda sebaiknya tidak membagikan video itu. Ia bisa mengecek sumber aslinya, menanyakan langsung ke teman yang ada di video, dan kalau masih ragu, melapor ke guru atau orang tua."
+  },
+  {
+   "set": "asli",
+   "kisi": 4,
+   "q": "Temanmu berkata, \"Akunku cuma isi foto makanan dan game, tidak perlu 2FA.\" Tanggapi pendapat itu dengan minimal dua alasan.",
+   "code": null,
+   "ans": "Pendapat itu kurang tepat. Akun yang dibobol bisa dipakai untuk menipu teman-temannya, misalnya mengirim tautan phishing atas namanya. Selain itu, kalau password yang sama juga dipakai di akun lain, pembobolan satu akun bisa merembet ke email atau akun sekolahnya. 2FA melindungi siapa yang bisa masuk ke akun, apa pun isinya."
+  },
+  {
+   "set": "tryout1",
+   "kisi": 1,
+   "q": "Program berikut dipakai untuk menentukan tuntas atau remedial.\na. Sebutkan tiga bug dan jenisnya.\nb. Tulis kode perbaikannya.\nc. Jelaskan dua langkah debugging.",
+   "code": "nilai = input(\"Nilai: \")\nif nilai > 75\n    print(\"Tuntas\")\nelse:\nprint(\"Remedial\")",
+   "ans": "a. Tidak ada titik dua setelah if nilai > 75, ini syntax error. print(\"Remedial\") tidak menjorok di bawah else, ini juga syntax error (IndentationError). Lalu hasil input() berupa teks dibandingkan dengan angka 75, ini runtime error (TypeError) yang baru muncul setelah kedua syntax error dibetulkan.\nb. Ubah baris pertama menjadi nilai = int(input(\"Nilai: \")), tambahkan titik dua setelah if nilai > 75, dan jorokkan print(\"Remedial\") ke dalam.\nc. Baca pesan error untuk tahu jenis dan barisnya, betulkan, lalu jalankan lagi dan coba dengan nilai 70 dan 80."
+  },
+  {
+   "set": "tryout1",
+   "kisi": 2,
+   "q": "Lengkapi tabel diskon dan total bayar untuk belanja Rp60.000, Rp100.000, Rp200.000, dan Rp350.000.",
+   "code": "if belanja > 300000:\n    diskon = 0.20 * belanja\nelif belanja > 150000:\n    diskon = 0.10 * belanja\nelif belanja > 75000:\n    diskon = 0.05 * belanja\nelse:\n    diskon = 0\ntotal_bayar = belanja - diskon",
+   "ans": "Rp60.000 tidak dapat diskon, jadi bayarnya Rp60.000.\nRp100.000 dapat 5%, yaitu Rp5.000, jadi bayarnya Rp95.000.\nRp200.000 dapat 10%, yaitu Rp20.000, jadi bayarnya Rp180.000.\nRp350.000 dapat 20%, yaitu Rp70.000, jadi bayarnya Rp280.000."
+  },
+  {
+   "set": "tryout1",
+   "kisi": 3,
+   "q": "Tulis program yang menerima suhu selama 3 hari. Suhu 30 ke atas \"Panas\", 25 sampai 29 \"Hangat\", dan di bawah 25 \"Sejuk\". Tulis juga outputnya untuk input 32, 25, dan 20.",
+   "code": null,
+   "ans": "for i in range(3):\n    suhu = int(input(\"Suhu: \"))\n    if suhu >= 30:\n        print(\"Panas\")\n    elif suhu >= 25:\n        print(\"Hangat\")\n    else:\n        print(\"Sejuk\")\n\n# Output:\n# Panas\n# Hangat\n# Sejuk"
+  },
+  {
+   "set": "tryout1",
+   "kisi": 4,
+   "q": "Seseorang menelepon, mengaku wali kelas, dan meminta kode OTP yang baru masuk ke HP-mu \"untuk mendaftarkan ujian\". Apakah ini phishing atau social engineering? Jelaskan perbedaannya.",
+   "code": null,
+   "ans": "Ini social engineering. Tidak ada pesan atau tautan palsu di sini. Pelaku menelepon dan menyamar sebagai orang yang kamu percaya supaya kamu mau memberikan kodenya. Phishing selalu memakai pesan, email, atau tautan palsu. Phishing memang termasuk social engineering, tetapi tidak semua social engineering berupa phishing."
+  },
+  {
+   "set": "tryout1",
+   "kisi": 5,
+   "q": "Sebuah akun baru mengirim DM dengan foto profil wajah yang sangat mulus. Sebutkan tiga ciri yang perlu kamu periksa untuk menduga foto itu buatan AI.",
+   "code": null,
+   "ans": "Perhatikan telinga yang bentuknya tidak sama, gigi yang terlalu banyak atau tidak rapi, rambut yang menyatu dengan latar, latar yang kabur atau bendanya melengkung, dan anting atau kacamata yang tidak sepasang. Cukup sebutkan tiga. Untuk memeriksanya, perbesar gambar dan cari gambar yang mirip di internet."
+  },
+  {
+   "set": "tryout2",
+   "kisi": 1,
+   "q": "Program kasir berikut bermasalah.\na. Sebutkan tiga bug dan jenisnya.\nb. Tulis kode perbaikannya.",
+   "code": "harga = 5000\njumlah = int(input(\"Jumlah: \"))\ntotal = harga + jumlah\nPrint(\"Total:\" total)",
+   "ans": "a. total = harga + jumlah memakai tanda tambah padahal seharusnya kali, ini logical error. Tidak ada koma di antara \"Total:\" dan total, ini syntax error. Print ditulis dengan P besar, sehingga Python tidak mengenalnya dan muncul NameError, yaitu runtime error yang baru terlihat setelah komanya dibetulkan.\nb. Ganti menjadi total = harga * jumlah, lalu print(\"Total:\", total)."
+  },
+  {
+   "set": "tryout2",
+   "kisi": 2,
+   "q": "Lengkapi tabel diskon dan total bayar untuk belanja Rp90.000, Rp150.000, Rp600.000, dan Rp1.200.000.",
+   "code": "if belanja > 1000000:\n    diskon = 0.30 * belanja\nelif belanja > 500000:\n    diskon = 0.20 * belanja\nelif belanja > 100000:\n    diskon = 0.10 * belanja\nelse:\n    diskon = 0\ntotal_bayar = belanja - diskon",
+   "ans": "Rp90.000 tidak dapat diskon, jadi bayarnya Rp90.000.\nRp150.000 dapat 10%, yaitu Rp15.000, jadi bayarnya Rp135.000.\nRp600.000 dapat 20%, yaitu Rp120.000, jadi bayarnya Rp480.000.\nRp1.200.000 dapat 30%, yaitu Rp360.000, jadi bayarnya Rp840.000."
+  },
+  {
+   "set": "tryout2",
+   "kisi": 3,
+   "q": "Tulis program yang menerima waktu lari (dalam detik) 3 siswa. Waktu 12 detik atau kurang \"Cepat\", 13 sampai 15 \"Sedang\", dan lebih dari 15 \"Perlu latihan\". Tulis juga outputnya untuk input 11, 15, dan 17.",
+   "code": null,
+   "ans": "for i in range(3):\n    waktu = int(input(\"Waktu: \"))\n    if waktu <= 12:\n        print(\"Cepat\")\n    elif waktu <= 15:\n        print(\"Sedang\")\n    else:\n        print(\"Perlu latihan\")\n\n# Output:\n# Cepat\n# Sedang\n# Perlu latihan"
+  },
+  {
+   "set": "tryout2",
+   "kisi": 4,
+   "q": "Jelaskan mengapa phishing disebut bagian dari social engineering, lalu tulis satu cara mencegah masing-masing.",
+   "code": null,
+   "ans": "Keduanya menipu manusianya supaya mau menyerahkan data sendiri. Phishing hanyalah salah satu caranya, yaitu lewat tautan atau pesan palsu. Untuk mencegah phishing, jangan klik tautan yang mencurigakan dan periksa alamat pengirimnya. Untuk mencegah social engineering, pastikan dulu identitas orangnya lewat jalur resmi, dan tanyakan pada diri sendiri kenapa ia butuh data itu."
+  },
+  {
+   "set": "tryout2",
+   "kisi": 5,
+   "q": "Temanmu membagikan foto seorang artis yang katanya sedang berada di kantin sekolahmu. Sebutkan tiga ciri yang bisa menunjukkan foto itu buatan AI, dan apa yang kamu lakukan sebelum ikut membagikannya.",
+   "code": null,
+   "ans": "Ciri yang bisa dicek antara lain jari yang tidak wajar, telinga atau gigi yang aneh, rambut yang menyatu dengan latar, tulisan atau benda di latar yang janggal, dan aksesori yang tidak simetris. Sebelum membagikan, berhenti dan pikirkan dulu. Perbesar gambarnya, cek akun resmi artis itu, dan cari di situs cek fakta. Kalau masih ragu, jangan dibagikan."
+  }
+ ],
+ "kisi": {
+  "1": "Perbandingan berantai",
+  "2": "Nested if",
+  "3": "append()",
+  "4": "Urutan kondisi if-elif",
+  "5": "Metode list vs fungsi bawaan",
+  "6": "if-elif-else",
+  "7": "sort()",
+  "8": "Nested if",
+  "9": "remove()",
+  "10": "remove() nilai kembar",
+  "11": "Syntax error",
+  "12": "Greedy",
+  "13": "Runtime error",
+  "14": "Fungsi + list + if",
+  "15": "Pengertian bug",
+  "16": "Nested loop",
+  "17": "Greedy",
+  "18": "Greedy & urutan pecahan",
+  "19": "Langkah debugging",
+  "20": "Divide & conquer",
+  "21": "Komentar #",
+  "22": "Diskon bertingkat",
+  "23": "remove()",
+  "24": "Tujuan greedy",
+  "25": "Pengertian debugging",
+  "26": "Rekursi divide & conquer",
+  "27": "Greedy",
+  "28": "Logical error & urutan operasi",
+  "29": "Fungsi berparameter",
+  "30": "Greedy kasir",
+  "31": "Penyalahgunaan data pribadi",
+  "32": "Phishing",
+  "33": "Data pribadi umum/spesifik",
+  "34": "Enkripsi end-to-end",
+  "35": "Tujuan enkripsi",
+  "36": "Sandi Caesar",
+  "37": "Social engineering",
+  "38": "2FA",
+  "39": "Stop, Think, Connect",
+  "40": "Ciri deepfake",
+  "41": "Undian palsu",
+  "42": "Ciri gambar AI",
+  "43": "Ancaman berbasis AI",
+  "44": "Cara aman berinternet",
+  "45": "FIPPs"
+ },
+ "esai": {
+  "1": "Debugging 3 bug",
+  "2": "Tabel diskon",
+  "3": "Program for + if-elif",
+  "4": "Phishing vs social engineering",
+  "5": "Ciri gambar AI"
+ },
+ "topik": {
+  "kondisi": [
+   1,
+   2,
+   4,
+   6,
+   8,
+   22
+  ],
+  "list": [
+   3,
+   5,
+   7,
+   9,
+   10,
+   23
+  ],
+  "loop-fungsi": [
+   14,
+   16,
+   29
+  ],
+  "greedy": [
+   12,
+   17,
+   18,
+   24,
+   27,
+   30
+  ],
+  "dnc": [
+   20,
+   26
+  ],
+  "bug": [
+   11,
+   13,
+   15,
+   19,
+   21,
+   25,
+   28
+  ],
+  "data": [
+   31,
+   33,
+   45
+  ],
+  "enkripsi": [
+   34,
+   35,
+   36
+  ],
+  "ancaman": [
+   32,
+   37,
+   38,
+   39,
+   41,
+   43,
+   44
+  ],
+  "ai-konten": [
+   40,
+   42
+  ]
+ }
+}
